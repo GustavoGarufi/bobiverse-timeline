@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bobiverse Timeline – We Are Legion (We Are Bob)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Bobiverse Timeline</h1>
+    <p class="subtitle">Spoiler-safe: show only events up to where you've read</p>
+  </header>
+
+  <section class="controls">
+    <div class="control-group">
+      <label>Include books</label>
+      <div id="book-checkboxes" class="book-checkboxes" aria-label="Which books to include in timeline"></div>
+    </div>
+    <div class="control-group">
+      <label>Where are you? (optional filters)</label>
+      <div class="filter-row">
+        <select id="filter-bob" aria-label="Filter chapters by Bob">
+          <option value="">Any Bob</option>
+        </select>
+        <select id="filter-year" aria-label="Filter chapters by year">
+          <option value="">Any year</option>
+        </select>
+        <select id="filter-system" aria-label="Filter chapters by star system">
+          <option value="">Any system</option>
+        </select>
+      </div>
+    </div>
+    <div class="control-group">
+      <label for="chapter-select">Show events up to chapter</label>
+      <select id="chapter-select" aria-label="Chapter (narrative order)"></select>
+    </div>
+  </section>
+
+  <main class="main">
+    <aside class="event-list-pane show-scrollbar" id="event-list-pane" aria-label="Events in range">
+      <h2>Events</h2>
+      <ul id="event-list"></ul>
+      <p id="no-events-msg" class="no-events hidden">No events in this range.</p>
+    </aside>
+    <div class="timeline-container">
+      <div class="zoom-controls" id="zoom-controls" aria-label="Timeline zoom">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <span id="zoom-label">100%</span>
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+      </div>
+      <div id="timeline-viz" class="timeline-viz" aria-label="Timeline visualization"></div>
+      <p id="no-timeline-msg" class="no-events hidden">No events to show. Add data or change filters.</p>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6713 @@
+{
+  "meta": {
+    "description": "Bobiverse timeline events. Sourced from Bobiverse Timeline Enhanced Google Sheet.",
+    "bookTitles": {
+      "1": "We Are Legion (We Are Bob)",
+      "2": "For We Are Many",
+      "3": "All These Worlds",
+      "4": "Heaven's River",
+      "5": "Not Till We Are Lost"
+    }
+  },
+  "events": [
+    {
+      "id": 1,
+      "book": 1,
+      "chapter": "1",
+      "bookOrder": 1,
+      "timeOrder": 1,
+      "year": 2016,
+      "month": 0,
+      "bob": "Original Bob",
+      "replicants": [
+        "Original Bob",
+        "Bob"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "Las Vegas",
+      "description": "Robert Johannson dies",
+      "death": true
+    },
+    {
+      "id": 2,
+      "book": 1,
+      "chapter": "1",
+      "bookOrder": 2,
+      "timeOrder": 2,
+      "year": 2036,
+      "month": 0,
+      "bob": "Other",
+      "replicants": [
+        "Other"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "US elects fundamentalist president"
+    },
+    {
+      "id": 3,
+      "book": 1,
+      "chapter": "1",
+      "bookOrder": 3,
+      "timeOrder": 3,
+      "year": 2040,
+      "month": 0,
+      "bob": "Other",
+      "replicants": [
+        "Other"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "US elects atheist president"
+    },
+    {
+      "id": 4,
+      "book": 1,
+      "chapter": "1",
+      "bookOrder": 4,
+      "timeOrder": 4,
+      "year": 2041,
+      "month": 0,
+      "bob": "Other",
+      "replicants": [
+        "Other"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Fundamentalists stage successful coup"
+    },
+    {
+      "id": 5,
+      "book": 1,
+      "chapter": "2",
+      "bookOrder": 5,
+      "timeOrder": 5,
+      "year": 2133,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "New Handletown",
+      "description": "Bob brought online as a replicant"
+    },
+    {
+      "id": 6,
+      "book": 1,
+      "chapter": "8",
+      "bookOrder": 6,
+      "timeOrder": 6,
+      "year": 2133,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "New Handletown",
+      "description": "Attack on Applied Synergetics facility"
+    },
+    {
+      "id": 7,
+      "book": 1,
+      "chapter": "12",
+      "bookOrder": 7,
+      "timeOrder": 7,
+      "year": 2133,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Bob launches from Earth and witnesses the First Battle of Sol"
+    },
+    {
+      "id": 8,
+      "book": 1,
+      "chapter": "14",
+      "bookOrder": 8,
+      "timeOrder": 8,
+      "year": 2144,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob arrives in Epsilon Eridani"
+    },
+    {
+      "id": 9,
+      "book": 1,
+      "chapter": "15",
+      "bookOrder": 9,
+      "timeOrder": 9,
+      "year": 2144,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Medeiros"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob fights the Battle of Epsilon Eridani against the Brazilian replicant, Medeiros"
+    },
+    {
+      "id": 10,
+      "book": 1,
+      "chapter": "16",
+      "bookOrder": 10,
+      "timeOrder": 10,
+      "year": 2144,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob begins making clones"
+    },
+    {
+      "id": 11,
+      "book": 1,
+      "chapter": "17",
+      "bookOrder": 11,
+      "timeOrder": 11,
+      "year": 2145,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Milo",
+        "Mario"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill, Riker, Milo, and Mario come online. Bob moves to Heaven 1A ship"
+    },
+    {
+      "id": 12,
+      "book": 1,
+      "chapter": "18",
+      "bookOrder": 12,
+      "timeOrder": 12,
+      "year": 2145,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Milo",
+        "Mario"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob leaves for Delta Eridani, Milo for Omicron2 Eridani, and Mario for Beta Hydri. Bill and Riker work on clones of themselves"
+    },
+    {
+      "id": 13,
+      "book": 1,
+      "chapter": "20",
+      "bookOrder": 14,
+      "timeOrder": 13,
+      "year": 2145,
+      "month": 12,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Homer",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Homer (Riker clone) and Garfield (Bill clone) come online, Riker and Homer leave for Sol"
+    },
+    {
+      "id": 14,
+      "book": 1,
+      "chapter": "22",
+      "bookOrder": 16,
+      "timeOrder": 14,
+      "year": 2150,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfleid",
+        "Calvin",
+        "Goku",
+        "Linus"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and Garfield create Calvin, Goku, and Linus, who then leave Epsilon Eridani in Heaven-3 ships"
+    },
+    {
+      "id": 15,
+      "book": 1,
+      "chapter": "25",
+      "bookOrder": 19,
+      "timeOrder": 15,
+      "year": 2151,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and Garfield perform successful test of SCUT"
+    },
+    {
+      "id": 16,
+      "book": 1,
+      "chapter": "19",
+      "bookOrder": 13,
+      "timeOrder": 16,
+      "year": 2152,
+      "month": 7,
+      "bob": "Milo",
+      "replicants": [
+        "Milo"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Milo arrives at Omicron2 Eridani A system, discovers Vulcan and Romulus"
+    },
+    {
+      "id": 17,
+      "book": 1,
+      "chapter": "23",
+      "bookOrder": 17,
+      "timeOrder": 17,
+      "year": 2153,
+      "month": 2,
+      "bob": "Milo",
+      "replicants": [
+        "Milo"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Milo leaves Omicron2 Eridani for 82 Eridani"
+    },
+    {
+      "id": 18,
+      "book": 1,
+      "chapter": "21",
+      "bookOrder": 15,
+      "timeOrder": 18,
+      "year": 2157,
+      "month": 1,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker and Homer arrive at Sol"
+    },
+    {
+      "id": 19,
+      "book": 1,
+      "chapter": "24",
+      "bookOrder": 18,
+      "timeOrder": 19,
+      "year": 2157,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Araujo"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker and Homer fight the Second Battle of Sol"
+    },
+    {
+      "id": 20,
+      "book": 1,
+      "chapter": "26",
+      "bookOrder": 20,
+      "timeOrder": 20,
+      "year": 2157,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker is contacted by Col. Butterworth of the USE, who provides colony ship plans an Earth history lesson"
+    },
+    {
+      "id": 21,
+      "book": 1,
+      "chapter": "29",
+      "bookOrder": 22,
+      "timeOrder": 21,
+      "year": 2157,
+      "month": 9,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker and Homer work on preparing to build colony ships"
+    },
+    {
+      "id": 22,
+      "book": 1,
+      "chapter": "31",
+      "bookOrder": 24,
+      "timeOrder": 22,
+      "year": 2158,
+      "month": 1,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Arthur",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Arthur and Charles (Riker clones) are online, Earth population estimated at 15 million"
+    },
+    {
+      "id": 23,
+      "book": 1,
+      "chapter": "33",
+      "bookOrder": 26,
+      "timeOrder": 23,
+      "year": 2158,
+      "month": 3,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Arthur",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker hosts first UN sessions"
+    },
+    {
+      "id": 24,
+      "book": 1,
+      "chapter": "34",
+      "bookOrder": 27,
+      "timeOrder": 24,
+      "year": 2158,
+      "month": 9,
+      "bob": "Homer",
+      "replicants": [
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Homer's thoughts on Riker's handling of the Earth Delegates"
+    },
+    {
+      "id": 25,
+      "book": 1,
+      "chapter": "36",
+      "bookOrder": 29,
+      "timeOrder": 25,
+      "year": 2158,
+      "month": 9,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "FAITH discovers they have no control over Riker, Butterworth makes scheduling concessions on ship construction"
+    },
+    {
+      "id": 26,
+      "book": 1,
+      "chapter": "32",
+      "bookOrder": 25,
+      "timeOrder": 26,
+      "year": 2158,
+      "month": 10,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Milo"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Milo's report on Vulcan and Romulus reaches Bill"
+    },
+    {
+      "id": 27,
+      "book": 1,
+      "chapter": "38",
+      "bookOrder": 32,
+      "timeOrder": 27,
+      "year": 2158,
+      "month": 11,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "VEHEMENT introduced, Bill meets Bob's relative Julia"
+    },
+    {
+      "id": 28,
+      "book": 1,
+      "chapter": "42",
+      "bookOrder": 36,
+      "timeOrder": 28,
+      "year": 2162,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Garfield talks to Bill about their working relationship, they begin fine-tuning VR physics (INCONSISTENCY NOTE: this chapter opens with a mention about the update from Riker & Homer, which is dated May in the previous chapter)"
+    },
+    {
+      "id": 29,
+      "book": 1,
+      "chapter": "41",
+      "bookOrder": 35,
+      "timeOrder": 29,
+      "year": 2162,
+      "month": 5,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Bill"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "SCUT plans reach Sol, Bobs share updates about Romulus, Vulcan, and Earth"
+    },
+    {
+      "id": 30,
+      "book": 1,
+      "chapter": "28",
+      "bookOrder": 30,
+      "timeOrder": 30,
+      "year": 2163,
+      "month": 11,
+      "bob": "Calvin",
+      "replicants": [
+        "Calvin",
+        "Goku"
+      ],
+      "system": "Alpha Centauri",
+      "planet": "",
+      "city": "",
+      "description": "Calvin arrives at Alpha Centauri B, discover remains of USE vessel; Goku arrives at Alpha Centauri A. They fight the First Battle of Alpha Centauri"
+    },
+    {
+      "id": 31,
+      "book": 1,
+      "chapter": "43",
+      "bookOrder": 37,
+      "timeOrder": 31,
+      "year": 2164,
+      "month": 9,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Arthur",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Colony ships halfway done, Sol system Bobs discuss plans"
+    },
+    {
+      "id": 32,
+      "book": 1,
+      "chapter": "45",
+      "bookOrder": 39,
+      "timeOrder": 32,
+      "year": 2165,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Bart"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bart (Calvin clone) contacts Bill and joins BobNet"
+    },
+    {
+      "id": 33,
+      "book": 1,
+      "chapter": "27",
+      "bookOrder": 21,
+      "timeOrder": 33,
+      "year": 2165,
+      "month": 4,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob discovers intelligent life at Delta Eridani"
+    },
+    {
+      "id": 34,
+      "book": 1,
+      "chapter": "30",
+      "bookOrder": 23,
+      "timeOrder": 34,
+      "year": 2165,
+      "month": 4,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin",
+        "Luke",
+        "Bender"
+      ],
+      "system": "Delta Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob clones Marvin, Luke, and Bender"
+    },
+    {
+      "id": 35,
+      "book": 1,
+      "chapter": "40",
+      "bookOrder": 34,
+      "timeOrder": 35,
+      "year": 2165,
+      "month": 4,
+      "bob": "Linus",
+      "replicants": [
+        "Linus",
+        "Henry Roberts"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "",
+      "city": "",
+      "description": "Linus arrives at Epsilon Indi, finds Australian probe Henry Roberts"
+    },
+    {
+      "id": 36,
+      "book": 1,
+      "chapter": "35",
+      "bookOrder": 28,
+      "timeOrder": 36,
+      "year": 2165,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin",
+        "Luke",
+        "Bender"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob witnesses gorilloid attack on Deltans, delivers flint to Archimedes"
+    },
+    {
+      "id": 37,
+      "book": 1,
+      "chapter": "37",
+      "bookOrder": 31,
+      "timeOrder": 37,
+      "year": 2165,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin",
+        "Bender"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Deltan Arnold uses an axe as weapon for the first time in large gorilloid attack"
+    },
+    {
+      "id": 38,
+      "book": 1,
+      "chapter": "46",
+      "bookOrder": 40,
+      "timeOrder": 38,
+      "year": 2165,
+      "month": 8,
+      "bob": "Milo",
+      "replicants": [
+        "Milo",
+        "Medeiros"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Milo is destroyed in the First Battle of 82 Eridani",
+      "death": true
+    },
+    {
+      "id": 39,
+      "book": 1,
+      "chapter": "39",
+      "bookOrder": 33,
+      "timeOrder": 39,
+      "year": 2165,
+      "month": 10,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin",
+        "Luke",
+        "Bender"
+      ],
+      "system": "Delta Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Luke leaves Delta Eridani for Kappa Ceti, Bender departs for Gamma Leporis A"
+    },
+    {
+      "id": 40,
+      "book": 1,
+      "chapter": "44",
+      "bookOrder": 38,
+      "timeOrder": 40,
+      "year": 2166,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob makes first contact with Archimedes, begins discussions to move the Deltan camp to the flint site"
+    },
+    {
+      "id": 41,
+      "book": 1,
+      "chapter": "47",
+      "bookOrder": 41,
+      "timeOrder": 41,
+      "year": 2166,
+      "month": 1,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Charles",
+        "Arthur"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Arthur is destroyed by a booby trap near Saturn",
+      "death": true
+    },
+    {
+      "id": 42,
+      "book": 1,
+      "chapter": "48",
+      "bookOrder": 42,
+      "timeOrder": 42,
+      "year": 2166,
+      "month": 5,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Deltan migration begins to their old village site"
+    },
+    {
+      "id": 43,
+      "book": 1,
+      "chapter": "49",
+      "bookOrder": 43,
+      "timeOrder": 43,
+      "year": 2166,
+      "month": 5,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker intercepts attempted hack from New Zealand, discovers Heaven plans were stolen from Australians; FAITH agrees to give up some reserve food for space on 3rd ship"
+    },
+    {
+      "id": 44,
+      "book": 1,
+      "chapter": "50",
+      "bookOrder": 44,
+      "timeOrder": 44,
+      "year": 2166,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Gorilloids attack Deltan migration party"
+    },
+    {
+      "id": 45,
+      "book": 1,
+      "chapter": "53",
+      "bookOrder": 47,
+      "timeOrder": 45,
+      "year": 2166,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Deltans attacked by leopard-analogue, Diana introduced"
+    },
+    {
+      "id": 46,
+      "book": 1,
+      "chapter": "55",
+      "bookOrder": 50,
+      "timeOrder": 46,
+      "year": 2166,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Deltans arrive at flint site (former home)"
+    },
+    {
+      "id": 47,
+      "book": 2,
+      "chapter": "1",
+      "bookOrder": 56,
+      "timeOrder": 47,
+      "year": 2167,
+      "month": 2,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Marvin determines origin area of Deltans"
+    },
+    {
+      "id": 48,
+      "book": 1,
+      "chapter": "56",
+      "bookOrder": 51,
+      "timeOrder": 48,
+      "year": 2167,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Bill & Garfield’s first comet arrives at Ragnarok, plans begin for non-anchored asteroid movers, Bill works on Bullwinkle"
+    },
+    {
+      "id": 49,
+      "book": 2,
+      "chapter": "3",
+      "bookOrder": 58,
+      "timeOrder": 49,
+      "year": 2167,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Archimedes learns that Bob builds other Bobs"
+    },
+    {
+      "id": 50,
+      "book": 1,
+      "chapter": "52",
+      "bookOrder": 46,
+      "timeOrder": 50,
+      "year": 2168,
+      "month": 1,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Homer reveals plans for ranching space station (aka farm donuts)"
+    },
+    {
+      "id": 51,
+      "book": 1,
+      "chapter": "57",
+      "bookOrder": 49,
+      "timeOrder": 51,
+      "year": 2169,
+      "month": 8,
+      "bob": "Mario",
+      "replicants": [
+        "Mario"
+      ],
+      "system": "Beta Hydri",
+      "planet": "GL19-4",
+      "city": "",
+      "description": "Mario arrives in Beta Hydri, discovers lack of metals and crashed alien ship (first evidence of The Others). He departs for Zeta Tucanae."
+    },
+    {
+      "id": 52,
+      "book": 2,
+      "chapter": "9",
+      "bookOrder": 64,
+      "timeOrder": 52,
+      "year": 2169,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Marvin discovers that something hunted Deltans to near extinction at their original (source) site"
+    },
+    {
+      "id": 53,
+      "book": 2,
+      "chapter": "11",
+      "bookOrder": 65,
+      "timeOrder": 53,
+      "year": 2169,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob teaches Archimedes jujitsu during mating season. Archimedes hooks up with Diana. Marvin discovers preyed Deltan remains near Camelot."
+    },
+    {
+      "id": 54,
+      "book": 1,
+      "chapter": "54",
+      "bookOrder": 48,
+      "timeOrder": 54,
+      "year": 2170,
+      "month": 10,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Charles",
+        "Ralph"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "First 2 colony ships, Exodus-1 and 2, complete"
+    },
+    {
+      "id": 55,
+      "book": 2,
+      "chapter": "4",
+      "bookOrder": 59,
+      "timeOrder": 55,
+      "year": 2170,
+      "month": 10,
+      "bob": "Mulder",
+      "replicants": [
+        "Mulder",
+        "Skinner",
+        "Jonny"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Mulder (Bill clone) discovers Poseidon in Eta Cassiopeiae, brings Skinner and Jonny online months later"
+    },
+    {
+      "id": 56,
+      "book": 2,
+      "chapter": "14",
+      "bookOrder": 67,
+      "timeOrder": 56,
+      "year": 2170,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Riker deals with Maldives' livestock sabotage at Sol; Homer admits he's been underreporting production to establish a surplus"
+    },
+    {
+      "id": 57,
+      "book": 1,
+      "chapter": "58",
+      "bookOrder": 52,
+      "timeOrder": 57,
+      "year": 2171,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Charles",
+        "Howard",
+        "Bert",
+        "Ernie"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "First two colony ships are loaded and depart for Vulcan, with Howard (Charles clone) as escort"
+    },
+    {
+      "id": 58,
+      "book": 2,
+      "chapter": "6",
+      "bookOrder": 61,
+      "timeOrder": 58,
+      "year": 2171,
+      "month": 4,
+      "bob": "Mulder",
+      "replicants": [
+        "Mulder",
+        "Bill"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "SCUT plans reach Mulder at Eta Cassiopeiae, Mulder joins BobNet"
+    },
+    {
+      "id": 59,
+      "book": 2,
+      "chapter": "12",
+      "bookOrder": 66,
+      "timeOrder": 59,
+      "year": 2171,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Bob"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bob receives SCUT plans and connects to BobNet"
+    },
+    {
+      "id": 60,
+      "book": 2,
+      "chapter": "17",
+      "bookOrder": 70,
+      "timeOrder": 60,
+      "year": 2171,
+      "month": 5,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Marvin & Bob lose a drone to flying predator (first contact with Deltans' original predator)"
+    },
+    {
+      "id": 61,
+      "book": 2,
+      "chapter": "7",
+      "bookOrder": 62,
+      "timeOrder": 61,
+      "year": 2171,
+      "month": 7,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "VEHEMENT attacks continue on Earth"
+    },
+    {
+      "id": 62,
+      "book": 1,
+      "chapter": "59",
+      "bookOrder": 53,
+      "timeOrder": 62,
+      "year": 2172,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Will Riker",
+        "Homer",
+        "Charles",
+        "Bart"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill hosts the first Bob-moot"
+    },
+    {
+      "id": 63,
+      "book": 2,
+      "chapter": "19",
+      "bookOrder": 72,
+      "timeOrder": 63,
+      "year": 2172,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob & Marvin engage flying Deltan predator, hippogriffs, after first attack on Deltans, destroy hippogriffs' island with ship buster; Bob exiled from Camelot"
+    },
+    {
+      "id": 64,
+      "book": 2,
+      "chapter": "18",
+      "bookOrder": 71,
+      "timeOrder": 64,
+      "year": 2172,
+      "month": 9,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Riker deals with another VEHEMENT attack"
+    },
+    {
+      "id": 65,
+      "book": 2,
+      "chapter": "22",
+      "bookOrder": 76,
+      "timeOrder": 65,
+      "year": 2173,
+      "month": 12,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob visits Archimedes, Marvin leaves Delta Eridani"
+    },
+    {
+      "id": 66,
+      "book": 1,
+      "chapter": "51",
+      "bookOrder": 45,
+      "timeOrder": 66,
+      "year": 2174,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill receives Milo’s last transmissions concerning 82 Eridani"
+    },
+    {
+      "id": 67,
+      "book": 2,
+      "chapter": "24",
+      "bookOrder": 78,
+      "timeOrder": 67,
+      "year": 2174,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Pete",
+        "Victor"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob clones, Pete and Victor, are online and preparing to leave Deltan system"
+    },
+    {
+      "id": 68,
+      "book": 2,
+      "chapter": "21",
+      "bookOrder": 74,
+      "timeOrder": 68,
+      "year": 2174,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker and Charles investigate more VEHEMENT attacks"
+    },
+    {
+      "id": 69,
+      "book": 2,
+      "chapter": "23",
+      "bookOrder": 77,
+      "timeOrder": 69,
+      "year": 2175,
+      "month": 9,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "VEHEMENT blows up donut at Earth"
+    },
+    {
+      "id": 70,
+      "book": 2,
+      "chapter": "26",
+      "bookOrder": 80,
+      "timeOrder": 70,
+      "year": 2175,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Communication to Homer detected"
+    },
+    {
+      "id": 71,
+      "book": 2,
+      "chapter": "28",
+      "bookOrder": 83,
+      "timeOrder": 71,
+      "year": 2175,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Homer",
+        "Charles",
+        "Ralph"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Homer discovered infected by VEHEMENT and cleaned. VEHEMENT tech HQ discovered"
+    },
+    {
+      "id": 72,
+      "book": 2,
+      "chapter": "37",
+      "bookOrder": 93,
+      "timeOrder": 72,
+      "year": 2176,
+      "month": 8,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Charles",
+        "Homer"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Homer self-deactivates",
+      "death": true
+    },
+    {
+      "id": 73,
+      "book": 2,
+      "chapter": "10",
+      "bookOrder": 75,
+      "timeOrder": 73,
+      "year": 2176,
+      "month": 11,
+      "bob": "Mario",
+      "replicants": [
+        "Mario"
+      ],
+      "system": "Zeta Tucanae",
+      "planet": "",
+      "city": "",
+      "description": "Mario discovers that The Others have harvested Zeta Tucanae"
+    },
+    {
+      "id": 74,
+      "book": 2,
+      "chapter": "40",
+      "bookOrder": 95,
+      "timeOrder": 74,
+      "year": 2178,
+      "month": 2,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Riker finds VEHEMENT leader, Vickers"
+    },
+    {
+      "id": 75,
+      "book": 2,
+      "chapter": "27",
+      "bookOrder": 82,
+      "timeOrder": 75,
+      "year": 2178,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Luke"
+      ],
+      "system": "Delta Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Luke contacts Bob from Kappa Ceti"
+    },
+    {
+      "id": 76,
+      "book": 2,
+      "chapter": "43",
+      "bookOrder": 98,
+      "timeOrder": 76,
+      "year": 2178,
+      "month": 3,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Riker takes out VEHEMENT leader and HQ after learning that Vickers invented replicant systems"
+    },
+    {
+      "id": 77,
+      "book": 2,
+      "chapter": "32",
+      "bookOrder": 86,
+      "timeOrder": 77,
+      "year": 2178,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Linus",
+        "Henry Roberts"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Linus and Henry Roberts arrive back at Bill, and they join BobNet. Linus reports on KKP (Klown Kar Planet)"
+    },
+    {
+      "id": 78,
+      "book": 2,
+      "chapter": "33",
+      "bookOrder": 87,
+      "timeOrder": 78,
+      "year": 2180,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Buster has mated, tents have become widespread, Deltan population growth issues lead to gang activity"
+    },
+    {
+      "id": 79,
+      "book": 2,
+      "chapter": "13",
+      "bookOrder": 81,
+      "timeOrder": 79,
+      "year": 2180,
+      "month": 5,
+      "bob": "Mario",
+      "replicants": [
+        "Mario",
+        "Bashful",
+        "Dopey",
+        "Sleepy",
+        "Hungry"
+      ],
+      "system": "Gliese 54",
+      "planet": "",
+      "city": "",
+      "description": "Mario builds space station and 4 Bobs (Bashful, Dopey, Sleepy, and Hungry) at Gliese 54"
+    },
+    {
+      "id": 80,
+      "book": 2,
+      "chapter": "15",
+      "bookOrder": 68,
+      "timeOrder": 80,
+      "year": 2180,
+      "month": 11,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Mario"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Mario gets SCUT and joins Bobnet, reports on The Others"
+    },
+    {
+      "id": 81,
+      "book": 2,
+      "chapter": "41",
+      "bookOrder": 96,
+      "timeOrder": 81,
+      "year": 2182,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Deltan riot occurs, Bob and Archimedes begin plans to repopulate other villages"
+    },
+    {
+      "id": 82,
+      "book": 2,
+      "chapter": "47",
+      "bookOrder": 102,
+      "timeOrder": 82,
+      "year": 2182,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Caerleon",
+      "description": "Deltan gangs leave to form second village, Caerleon"
+    },
+    {
+      "id": 83,
+      "book": 2,
+      "chapter": "56",
+      "bookOrder": 108,
+      "timeOrder": 83,
+      "year": 2183,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Minor update on Deltans"
+    },
+    {
+      "id": 84,
+      "book": 1,
+      "chapter": "60",
+      "bookOrder": 54,
+      "timeOrder": 84,
+      "year": 2185,
+      "month": 4,
+      "bob": "Khan",
+      "replicants": [
+        "Khan",
+        "Hannibal",
+        "Tom",
+        "Barney",
+        "Fred",
+        "Elmer",
+        "Jackson",
+        "Hector"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Khan and strike force fight the Second Battle of 82 Eridani. First use of plasma spikes.",
+      "death": true
+    },
+    {
+      "id": 85,
+      "book": 2,
+      "chapter": "34",
+      "bookOrder": 90,
+      "timeOrder": 85,
+      "year": 2185,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Loki",
+        "Elmer",
+        "Henry Roberts",
+        "Linus"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Strike on 82 Eridani against Medeiros launched, Henry joins large group VR session, Bill tests first Bullwinkle prototype"
+    },
+    {
+      "id": 86,
+      "book": 2,
+      "chapter": "36",
+      "bookOrder": 92,
+      "timeOrder": 86,
+      "year": 2187,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill demonstrates working asteroid moving system using SURGE pusher plates"
+    },
+    {
+      "id": 87,
+      "book": 2,
+      "chapter": "30",
+      "bookOrder": 88,
+      "timeOrder": 87,
+      "year": 2187,
+      "month": 11,
+      "bob": "Bashful",
+      "replicants": [
+        "Bashful"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Bashful discovers advanced tech at Gliese 877, is attacked and self-destructs"
+    },
+    {
+      "id": 88,
+      "book": 2,
+      "chapter": "38",
+      "bookOrder": 89,
+      "timeOrder": 88,
+      "year": 2188,
+      "month": 5,
+      "bob": "Hal",
+      "replicants": [
+        "Hal"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Hal is involved in the second half of the First Battle of Gliese 877 against The Others"
+    },
+    {
+      "id": 89,
+      "book": 2,
+      "chapter": "39",
+      "bookOrder": 94,
+      "timeOrder": 89,
+      "year": 2188,
+      "month": 8,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Bob",
+        "Thor",
+        "Garfield",
+        "Hungry",
+        "Wally"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill hosts a Bob-moot to discuss The Others threat"
+    },
+    {
+      "id": 90,
+      "book": 1,
+      "chapter": "61",
+      "bookOrder": 55,
+      "timeOrder": 90,
+      "year": 2188,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bert",
+        "Ernie"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Colonization of Vulcan begins with Howard overseeing"
+    },
+    {
+      "id": 91,
+      "book": 2,
+      "chapter": "2",
+      "bookOrder": 57,
+      "timeOrder": 91,
+      "year": 2188,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "First raptor attack on Vulcan colony"
+    },
+    {
+      "id": 92,
+      "book": 2,
+      "chapter": "5",
+      "bookOrder": 60,
+      "timeOrder": 92,
+      "year": 2188,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Security fence around Vulcan colony town, Landing, completed, offloading of colonists begins"
+    },
+    {
+      "id": 93,
+      "book": 2,
+      "chapter": "44",
+      "bookOrder": 99,
+      "timeOrder": 93,
+      "year": 2189,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Howard",
+        "Loki",
+        "Marvin",
+        "Dopey",
+        "Hungry",
+        "Thor",
+        "Mario"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Garfield tests flying android, Rocky"
+    },
+    {
+      "id": 94,
+      "book": 2,
+      "chapter": "8",
+      "bookOrder": 63,
+      "timeOrder": 94,
+      "year": 2189,
+      "month": 4,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Sam"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Exodus 3, piloted by Sam arrives at Romulus"
+    },
+    {
+      "id": 95,
+      "book": 2,
+      "chapter": "16",
+      "bookOrder": 69,
+      "timeOrder": 95,
+      "year": 2189,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Howard informs Butterworth of The Others"
+    },
+    {
+      "id": 96,
+      "book": 2,
+      "chapter": "20",
+      "bookOrder": 73,
+      "timeOrder": 96,
+      "year": 2189,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Bob's family comes out of stasis and disembark on Romulus, egg-laying parasite discovered on Vulcan"
+    },
+    {
+      "id": 97,
+      "book": 2,
+      "chapter": "25",
+      "bookOrder": 79,
+      "timeOrder": 97,
+      "year": 2189,
+      "month": 11,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard meets Bridget"
+    },
+    {
+      "id": 98,
+      "book": 2,
+      "chapter": "46",
+      "bookOrder": 101,
+      "timeOrder": 98,
+      "year": 2190,
+      "month": 2,
+      "bob": "Rudy",
+      "replicants": [
+        "Rudy",
+        "Edwin",
+        "Will Riker"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Klown Kar Planet",
+      "city": "",
+      "description": "Rudy and Edwin arrive at KKP with colonists"
+    },
+    {
+      "id": 99,
+      "book": 2,
+      "chapter": "29",
+      "bookOrder": 84,
+      "timeOrder": 99,
+      "year": 2190,
+      "month": 4,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Raptors break through fence at Vulcan settlement"
+    },
+    {
+      "id": 100,
+      "book": 2,
+      "chapter": "31",
+      "bookOrder": 85,
+      "timeOrder": 100,
+      "year": 2191,
+      "month": 1,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard rolls out AMI-controlled surveillance drone and Cupid bug hunter system, has Bridget test first batch of whiskey, and introduces Bridget to Stephan"
+    },
+    {
+      "id": 101,
+      "book": 2,
+      "chapter": "35",
+      "bookOrder": 91,
+      "timeOrder": 101,
+      "year": 2192,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard and Bridget produce an acceptable batch of whiskey"
+    },
+    {
+      "id": 102,
+      "book": 2,
+      "chapter": "42",
+      "bookOrder": 97,
+      "timeOrder": 102,
+      "year": 2193,
+      "month": 3,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard chats with Bridget and Stéphane about distillery business and life as a replicant"
+    },
+    {
+      "id": 103,
+      "book": 2,
+      "chapter": "45",
+      "bookOrder": 100,
+      "timeOrder": 103,
+      "year": 2193,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Will Riker"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard and Riker begin looking into replicant tech"
+    },
+    {
+      "id": 104,
+      "book": 2,
+      "chapter": "48",
+      "bookOrder": 103,
+      "timeOrder": 104,
+      "year": 2193,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Bridget surgery"
+    },
+    {
+      "id": 105,
+      "book": 2,
+      "chapter": "65",
+      "bookOrder": 120,
+      "timeOrder": 105,
+      "year": 2195,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Archimedes becomes grandfather"
+    },
+    {
+      "id": 106,
+      "book": 2,
+      "chapter": "49",
+      "bookOrder": 104,
+      "timeOrder": 106,
+      "year": 2195,
+      "month": 3,
+      "bob": "Mulder",
+      "replicants": [
+        "Mulder",
+        "Marcus",
+        "Monty"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Colonization of Poseidon begins with Mulder overseeing"
+    },
+    {
+      "id": 107,
+      "book": 2,
+      "chapter": "51",
+      "bookOrder": 106,
+      "timeOrder": 107,
+      "year": 2195,
+      "month": 4,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Bridget and Stephane married; Howard leaves Vulcan, Dexter takes over"
+    },
+    {
+      "id": 108,
+      "book": 2,
+      "chapter": "50",
+      "bookOrder": 105,
+      "timeOrder": 108,
+      "year": 2195,
+      "month": 11,
+      "bob": "Loki",
+      "replicants": [
+        "Loki",
+        "Elmer",
+        "Vern",
+        "Surly",
+        "Hank",
+        "Jeffery",
+        "Milton",
+        "Zeke"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Third Battle of 82 Eridani takes place with Loki leading, Bobs claim system, discover 2 habitable planets and 1 moon",
+      "death": true
+    },
+    {
+      "id": 109,
+      "book": 2,
+      "chapter": "52",
+      "bookOrder": 107,
+      "timeOrder": 109,
+      "year": 2195,
+      "month": 12,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Monty",
+        "Will Riker",
+        "Marvin",
+        "Luke"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "82 Eridani report reaches Bill, talk of looking for Bender begins"
+    },
+    {
+      "id": 110,
+      "book": 2,
+      "chapter": "53",
+      "bookOrder": 110,
+      "timeOrder": 110,
+      "year": 2196,
+      "month": 4,
+      "bob": "Hal",
+      "replicants": [
+        "Hal",
+        "Mario"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Hal returns to GL877, scouts and heads to GL 54"
+    },
+    {
+      "id": 111,
+      "book": 2,
+      "chapter": "54",
+      "bookOrder": 111,
+      "timeOrder": 111,
+      "year": 2197,
+      "month": 10,
+      "bob": "Hal",
+      "replicants": [
+        "Hal"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Hal receives message that The Others are headed to GL 54"
+    },
+    {
+      "id": 112,
+      "book": 2,
+      "chapter": "58",
+      "bookOrder": 112,
+      "timeOrder": 112,
+      "year": 2198,
+      "month": 7,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Dexter"
+      ],
+      "system": "Interstellar Space",
+      "planet": "Romulus",
+      "city": "New Jerusalem",
+      "description": "FAITH colony separates church from state, Cranston steps down"
+    },
+    {
+      "id": 113,
+      "book": 2,
+      "chapter": "62",
+      "bookOrder": 116,
+      "timeOrder": 113,
+      "year": 2201,
+      "month": 11,
+      "bob": "Mulder",
+      "replicants": [
+        "Mulder",
+        "Monty",
+        "Marcus",
+        "Will Riker"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Mulder leaves Poseidon"
+    },
+    {
+      "id": 114,
+      "book": 2,
+      "chapter": "57",
+      "bookOrder": 109,
+      "timeOrder": 114,
+      "year": 2204,
+      "month": 10,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Bruce",
+        "Mario",
+        "Hal",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill holds moot to discuss Others and reveal images"
+    },
+    {
+      "id": 115,
+      "book": 2,
+      "chapter": "55",
+      "bookOrder": 114,
+      "timeOrder": 115,
+      "year": 2204,
+      "month": 10,
+      "bob": "Bill",
+      "replicants": [
+        "Bill"
+      ],
+      "system": "Gliese 54",
+      "planet": "",
+      "city": "",
+      "description": "Bill makes contact with others via probe in GL 54"
+    },
+    {
+      "id": 116,
+      "book": 2,
+      "chapter": "59",
+      "bookOrder": 113,
+      "timeOrder": 116,
+      "year": 2205,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Mario",
+        "Claude",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Others launch mission to NN 4285"
+    },
+    {
+      "id": 117,
+      "book": 2,
+      "chapter": "60",
+      "bookOrder": 115,
+      "timeOrder": 117,
+      "year": 2205,
+      "month": 5,
+      "bob": "Claude",
+      "replicants": [
+        "Claude",
+        "Bill"
+      ],
+      "system": "Gamma Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Claude arrives in Gamma Pavonis"
+    },
+    {
+      "id": 118,
+      "book": 2,
+      "chapter": "61",
+      "bookOrder": 118,
+      "timeOrder": 118,
+      "year": 2205,
+      "month": 9,
+      "bob": "Oliver",
+      "replicants": [
+        "Oliver",
+        "Bill"
+      ],
+      "system": "Alpha Centauri",
+      "planet": "",
+      "city": "",
+      "description": "Oliver (Bill clone) comes online in Alpha Centauri"
+    },
+    {
+      "id": 119,
+      "book": 2,
+      "chapter": "63",
+      "bookOrder": 119,
+      "timeOrder": 119,
+      "year": 2207,
+      "month": 2,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques",
+        "Bill"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Jacques discovers intelligent life (Pavs) at Delta Pavonis"
+    },
+    {
+      "id": 120,
+      "book": 2,
+      "chapter": "64",
+      "bookOrder": 117,
+      "timeOrder": 120,
+      "year": 2207,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Jacques",
+        "Garfield",
+        "Elmer",
+        "Bob"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill holds another moot to discuss Others"
+    },
+    {
+      "id": 121,
+      "book": 2,
+      "chapter": "66",
+      "bookOrder": 121,
+      "timeOrder": 121,
+      "year": 2208,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Claude",
+        "Jacques",
+        "Oliver",
+        "Thor",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Others launch convoy to Delta Pavonis"
+    },
+    {
+      "id": 122,
+      "book": 2,
+      "chapter": "67",
+      "bookOrder": 122,
+      "timeOrder": 122,
+      "year": 2210,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bill",
+        "Garfield",
+        "Dexter"
+      ],
+      "system": "HIP 14101",
+      "planet": "",
+      "city": "",
+      "description": "Howard explores HIP 14101, human android prototype experimenting begins prior to Stephane's death"
+    },
+    {
+      "id": 123,
+      "book": 2,
+      "chapter": "69",
+      "bookOrder": 123,
+      "timeOrder": 123,
+      "year": 2211,
+      "month": 1,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bill",
+        "Garfield",
+        "Dexter",
+        "Bob"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard uses human android prototype (Manny) to attend Stephane's funeral"
+    },
+    {
+      "id": 124,
+      "book": 2,
+      "chapter": "70",
+      "bookOrder": 124,
+      "timeOrder": 124,
+      "year": 2211,
+      "month": 5,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard talks Butterworth into being replicated upon death"
+    },
+    {
+      "id": 125,
+      "book": 2,
+      "chapter": "68",
+      "bookOrder": 125,
+      "timeOrder": 125,
+      "year": 2212,
+      "month": 9,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "Delta Pavonis 4",
+      "city": "",
+      "description": "Jacques catalogs Pav planet and society"
+    },
+    {
+      "id": 126,
+      "book": 3,
+      "chapter": "3",
+      "bookOrder": 135,
+      "timeOrder": 126,
+      "year": 2212,
+      "month": 11,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus discusses concerning governing on Poseidon with Cal and Gina"
+    },
+    {
+      "id": 127,
+      "book": 2,
+      "chapter": "71",
+      "bookOrder": 126,
+      "timeOrder": 127,
+      "year": 2213,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Bob uses Deltan android on Delta Eridani"
+    },
+    {
+      "id": 128,
+      "book": 3,
+      "chapter": "8",
+      "bookOrder": 140,
+      "timeOrder": 128,
+      "year": 2214,
+      "month": 6,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus uses android for the first time, helps plot revolution on Poseidon"
+    },
+    {
+      "id": 129,
+      "book": 3,
+      "chapter": "13",
+      "bookOrder": 145,
+      "timeOrder": 129,
+      "year": 2215,
+      "month": 2,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus unveils aerial cities to revolutionaries"
+    },
+    {
+      "id": 130,
+      "book": 3,
+      "chapter": "16",
+      "bookOrder": 149,
+      "timeOrder": 130,
+      "year": 2215,
+      "month": 3,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus",
+        "Will Riker"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus moves some Poseidon residences to aerial cities"
+    },
+    {
+      "id": 131,
+      "book": 3,
+      "chapter": "19",
+      "bookOrder": 151,
+      "timeOrder": 131,
+      "year": 2215,
+      "month": 9,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Poseidon council cuts off aerial residents, blows up Marcus’s decoy"
+    },
+    {
+      "id": 132,
+      "book": 3,
+      "chapter": "26",
+      "bookOrder": 158,
+      "timeOrder": 132,
+      "year": 2215,
+      "month": 9,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Poseidon council strikes at revolutionaries, Marcus strikes back"
+    },
+    {
+      "id": 133,
+      "book": 3,
+      "chapter": "31",
+      "bookOrder": 162,
+      "timeOrder": 133,
+      "year": 2215,
+      "month": 9,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus seems to have won the war against the council"
+    },
+    {
+      "id": 134,
+      "book": 3,
+      "chapter": "35",
+      "bookOrder": 165,
+      "timeOrder": 134,
+      "year": 2215,
+      "month": 10,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus and revolutionaries discuss fate of the council and future plans for Poseidon"
+    },
+    {
+      "id": 135,
+      "book": 2,
+      "chapter": "75",
+      "bookOrder": 130,
+      "timeOrder": 135,
+      "year": 2216,
+      "month": 1,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard uses realistic android to meet Bridget"
+    },
+    {
+      "id": 136,
+      "book": 2,
+      "chapter": "72",
+      "bookOrder": 128,
+      "timeOrder": 136,
+      "year": 2217,
+      "month": 2,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Andrew",
+        "Jacques",
+        "Charlie"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "The Battle of Delta Pavonis is the real battle with The Others; they announce plans to harvest Sol and Epsilon Eridani next"
+    },
+    {
+      "id": 137,
+      "book": 2,
+      "chapter": "73",
+      "bookOrder": 129,
+      "timeOrder": 137,
+      "year": 2217,
+      "month": 2,
+      "bob": "Phineas",
+      "replicants": [
+        "Phineas",
+        "Ferb"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "Delta Pavonis 4",
+      "city": "",
+      "description": "Phineas and Ferb rescue 20,000 Pavs"
+    },
+    {
+      "id": 138,
+      "book": 3,
+      "chapter": "2",
+      "bookOrder": 134,
+      "timeOrder": 138,
+      "year": 2217,
+      "month": 2,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard goes to Bridget for consolation after battle with Others"
+    },
+    {
+      "id": 139,
+      "book": 2,
+      "chapter": "74",
+      "bookOrder": 127,
+      "timeOrder": 139,
+      "year": 2217,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Jacques",
+        "Howard",
+        "Tony",
+        "Thor",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill gets an idea to deal with the Others"
+    },
+    {
+      "id": 140,
+      "book": 3,
+      "chapter": "4",
+      "bookOrder": 136,
+      "timeOrder": 140,
+      "year": 2217,
+      "month": 11,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard is in a relationship with Bridget"
+    },
+    {
+      "id": 141,
+      "book": 3,
+      "chapter": "7",
+      "bookOrder": 139,
+      "timeOrder": 141,
+      "year": 2217,
+      "month": 11,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Butterworth ends his life after being diagnosed with a degenerative neurological disease"
+    },
+    {
+      "id": 142,
+      "book": 3,
+      "chapter": "9",
+      "bookOrder": 141,
+      "timeOrder": 142,
+      "year": 2218,
+      "month": 2,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard is confronted by Bridget’s daughter, Rosie"
+    },
+    {
+      "id": 143,
+      "book": 3,
+      "chapter": "39",
+      "bookOrder": 173,
+      "timeOrder": 143,
+      "year": 2218,
+      "month": 2,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus has no further duties on Poseidon, considers exploring the ocean"
+    },
+    {
+      "id": 144,
+      "book": 3,
+      "chapter": "14",
+      "bookOrder": 146,
+      "timeOrder": 144,
+      "year": 2218,
+      "month": 5,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard meets some of Bridget’s friends over dinner"
+    },
+    {
+      "id": 145,
+      "book": 3,
+      "chapter": "12",
+      "bookOrder": 144,
+      "timeOrder": 145,
+      "year": 2218,
+      "month": 10,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Julia dies, Riker uses android to attend funeral"
+    },
+    {
+      "id": 146,
+      "book": 3,
+      "chapter": "20",
+      "bookOrder": 148,
+      "timeOrder": 146,
+      "year": 2219,
+      "month": 6,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "HIP 14101",
+      "planet": "Odin",
+      "city": "",
+      "description": "Howard discovers life in atmosphere of Odin, a gas giant at HIP 14101, brings Bridget into his VR using VR gear"
+    },
+    {
+      "id": 147,
+      "book": 3,
+      "chapter": "23",
+      "bookOrder": 156,
+      "timeOrder": 147,
+      "year": 2220,
+      "month": 5,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Bridget dies, children block efforts to replicate her"
+    },
+    {
+      "id": 148,
+      "book": 3,
+      "chapter": "29",
+      "bookOrder": 160,
+      "timeOrder": 148,
+      "year": 2220,
+      "month": 5,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard deals with the trial"
+    },
+    {
+      "id": 149,
+      "book": 3,
+      "chapter": "37",
+      "bookOrder": 167,
+      "timeOrder": 149,
+      "year": 2220,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bill"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Judge rules in favor of Bridget’s will, Rosie attempts to sabotage Bridget's stasis pod, Howard has Bill replicate Bridget during the trial"
+    },
+    {
+      "id": 150,
+      "book": 3,
+      "chapter": "18",
+      "bookOrder": 150,
+      "timeOrder": 150,
+      "year": 2220,
+      "month": 10,
+      "bob": "Mack",
+      "replicants": [
+        "Mack",
+        "Jack",
+        "Issac",
+        "Owen"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Mack arrives with first colonists at 82 Eridani; Canadians settle on Asgard, Japanese settle on Takamagahara; Jack names Asgard’s habitable moon Valhalla"
+    },
+    {
+      "id": 151,
+      "book": 3,
+      "chapter": "41",
+      "bookOrder": 153,
+      "timeOrder": 151,
+      "year": 2220,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "HIP 14101",
+      "planet": "Odin",
+      "city": "",
+      "description": "Howard brings Bridget online as a replicant"
+    },
+    {
+      "id": 152,
+      "book": 2,
+      "chapter": "76",
+      "bookOrder": 131,
+      "timeOrder": 152,
+      "year": 2220,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Archimedes’ wife Diana dies"
+    },
+    {
+      "id": 153,
+      "book": 3,
+      "chapter": "44",
+      "bookOrder": 154,
+      "timeOrder": 153,
+      "year": 2220,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Bill",
+        "Henry Roberts"
+      ],
+      "system": "HIP 14101",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bridget and Howard check out Odin life via flying android; Bridget attends her first moot"
+    },
+    {
+      "id": 154,
+      "book": 2,
+      "chapter": "77",
+      "bookOrder": 132,
+      "timeOrder": 154,
+      "year": 2221,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Jacques",
+        "Will Riker",
+        "Andrew"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Others finish stripping Delta Pavonis, Bill wakes Hazjiar and 7 other Pavs to decide if they want to go back to their home planet (Aszjan) or find a new one"
+    },
+    {
+      "id": 155,
+      "book": 3,
+      "chapter": "46",
+      "bookOrder": 155,
+      "timeOrder": 155,
+      "year": 2221,
+      "month": 6,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "HIP 14101",
+      "planet": "Odin",
+      "city": "",
+      "description": "Howard and Bridget discuss building a prototype floating city on Odin"
+    },
+    {
+      "id": 156,
+      "book": 3,
+      "chapter": "6",
+      "bookOrder": 138,
+      "timeOrder": 156,
+      "year": 2223,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill is capable of moving planets, has cloned Icarus and Daedalus"
+    },
+    {
+      "id": 157,
+      "book": 3,
+      "chapter": "11",
+      "bookOrder": 143,
+      "timeOrder": 157,
+      "year": 2223,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Mario"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Mario reports to Bill on further discovery of Others’ system stripping"
+    },
+    {
+      "id": 158,
+      "book": 3,
+      "chapter": "21",
+      "bookOrder": 152,
+      "timeOrder": 158,
+      "year": 2223,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Mack",
+        "Thor",
+        "Oliver",
+        "Jacques",
+        "Issac",
+        "Loki",
+        "Will Riker",
+        "Medeiros"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Mack destroyed by Medeiros, starting the Fourth Battle of 82 Eridani"
+    },
+    {
+      "id": 159,
+      "book": 3,
+      "chapter": "25",
+      "bookOrder": 157,
+      "timeOrder": 159,
+      "year": 2223,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Will Riker",
+        "Garfield",
+        "Medeiros"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and team begin dealing with Medeiros at 82 Eridani"
+    },
+    {
+      "id": 160,
+      "book": 3,
+      "chapter": "30",
+      "bookOrder": 161,
+      "timeOrder": 160,
+      "year": 2223,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Mack",
+        "Medeiros"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "The Bobs and the 82 Eridani colonists take out Medeiros, and bring Mack back online"
+    },
+    {
+      "id": 161,
+      "book": 3,
+      "chapter": "1",
+      "bookOrder": 133,
+      "timeOrder": 161,
+      "year": 2224,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "All These Worlds begins. Bob hunts with Deltans via android, including Arnold's son Donald; their group is accosted by a group led by Fred"
+    },
+    {
+      "id": 162,
+      "book": 3,
+      "chapter": "5",
+      "bookOrder": 137,
+      "timeOrder": 162,
+      "year": 2224,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob executes ploy to outsmart Fred's group"
+    },
+    {
+      "id": 163,
+      "book": 3,
+      "chapter": "10",
+      "bookOrder": 142,
+      "timeOrder": 163,
+      "year": 2224,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob avoids Fred’s group while solo hunting"
+    },
+    {
+      "id": 164,
+      "book": 3,
+      "chapter": "28",
+      "bookOrder": 159,
+      "timeOrder": 164,
+      "year": 2224,
+      "month": 4,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob catches Fred alone, threatens him"
+    },
+    {
+      "id": 165,
+      "book": 3,
+      "chapter": "34",
+      "bookOrder": 164,
+      "timeOrder": 165,
+      "year": 2224,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Fred and co. kidnap Archimedes, Buster kills Fred during rescue"
+    },
+    {
+      "id": 166,
+      "book": 3,
+      "chapter": "40",
+      "bookOrder": 175,
+      "timeOrder": 166,
+      "year": 2225,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Archimedes develops a plan to make peace with the other village"
+    },
+    {
+      "id": 167,
+      "book": 3,
+      "chapter": "50",
+      "bookOrder": 182,
+      "timeOrder": 167,
+      "year": 2225,
+      "month": 4,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "The two Deltan villages have established trade"
+    },
+    {
+      "id": 168,
+      "book": 3,
+      "chapter": "56",
+      "bookOrder": 168,
+      "timeOrder": 168,
+      "year": 2226,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "HIP 14101",
+      "planet": "Odin",
+      "city": "Rivendell",
+      "description": "Howard and Bridget deploy floating city, Rivendell, in Odin’s atmosphere, floating blimp animal promptly attempts to mate with it"
+    },
+    {
+      "id": 169,
+      "book": 3,
+      "chapter": "22",
+      "bookOrder": 169,
+      "timeOrder": 169,
+      "year": 2227,
+      "month": 3,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil investigate 2 Others cargo ship remains at Delta Pavonis, discover Casimir power source"
+    },
+    {
+      "id": 170,
+      "book": 3,
+      "chapter": "15",
+      "bookOrder": 147,
+      "timeOrder": 170,
+      "year": 2227,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Charles reports material shortages to Riker, Riker tries to sell UN on putting Earth population in stasis"
+    },
+    {
+      "id": 171,
+      "book": 3,
+      "chapter": "24",
+      "bookOrder": 171,
+      "timeOrder": 171,
+      "year": 2227,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil continue investigating Others wreckage"
+    },
+    {
+      "id": 172,
+      "book": 3,
+      "chapter": "27",
+      "bookOrder": 172,
+      "timeOrder": 172,
+      "year": 2227,
+      "month": 7,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil power up Others cargo ship, report to Bill"
+    },
+    {
+      "id": 173,
+      "book": 3,
+      "chapter": "32",
+      "bookOrder": 163,
+      "timeOrder": 173,
+      "year": 2227,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Will Riker"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and Garfield test prototype of Others power source"
+    },
+    {
+      "id": 174,
+      "book": 3,
+      "chapter": "36",
+      "bookOrder": 166,
+      "timeOrder": 174,
+      "year": 2227,
+      "month": 10,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Riker informs UN of the Others’ ship, Bellerophon"
+    },
+    {
+      "id": 175,
+      "book": 3,
+      "chapter": "33",
+      "bookOrder": 174,
+      "timeOrder": 175,
+      "year": 2227,
+      "month": 10,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Bill",
+        "Thor",
+        "Will Riker"
+      ],
+      "system": "Delta Pavonis",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill holds moot to discuss Herschel & Neil's findings, announces some monitoring drones have been found by Others"
+    },
+    {
+      "id": 176,
+      "book": 3,
+      "chapter": "42",
+      "bookOrder": 176,
+      "timeOrder": 176,
+      "year": 2228,
+      "month": 2,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Mack"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Mack has been unable to detect any signs of Medeiros at 82 Eridani, feels they should've found something"
+    },
+    {
+      "id": 177,
+      "book": 3,
+      "chapter": "51",
+      "bookOrder": 183,
+      "timeOrder": 177,
+      "year": 2230,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Herschel",
+        "Neil",
+        "Oliver",
+        "Dexter",
+        "Garfield",
+        "Mario",
+        "Will Riker"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill holds status update moot, monitoring sphere planned for Sol to detect Others convoy"
+    },
+    {
+      "id": 178,
+      "book": 3,
+      "chapter": "53",
+      "bookOrder": 186,
+      "timeOrder": 178,
+      "year": 2230,
+      "month": 8,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Claude"
+      ],
+      "system": "Gamma Pavonis",
+      "planet": "",
+      "city": "",
+      "description": "Bill fails to convince Claude to divert his growing Gamma Pavonis defense Force to Sol"
+    },
+    {
+      "id": 179,
+      "book": 3,
+      "chapter": "59",
+      "bookOrder": 191,
+      "timeOrder": 179,
+      "year": 2230,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Howard and Bridget attend Howie's wedding"
+    },
+    {
+      "id": 180,
+      "book": 3,
+      "chapter": "17",
+      "bookOrder": 180,
+      "timeOrder": 180,
+      "year": 2232,
+      "month": 1,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "",
+      "planet": "",
+      "city": "",
+      "description": "Icarus and Daedalus are in transit to The Others homeworld in Gliese 877"
+    },
+    {
+      "id": 181,
+      "book": 3,
+      "chapter": "61",
+      "bookOrder": 193,
+      "timeOrder": 181,
+      "year": 2232,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob comes to terms with Archimedes's eventual death"
+    },
+    {
+      "id": 182,
+      "book": 3,
+      "chapter": "69",
+      "bookOrder": 201,
+      "timeOrder": 182,
+      "year": 2233,
+      "month": 5,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Archimedes dies, Bob leaves Eden"
+    },
+    {
+      "id": 183,
+      "book": 3,
+      "chapter": "72",
+      "bookOrder": 204,
+      "timeOrder": 183,
+      "year": 2233,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "Camelot",
+      "description": "Bob says goodbye to Eden"
+    },
+    {
+      "id": 184,
+      "book": 3,
+      "chapter": "38",
+      "bookOrder": 170,
+      "timeOrder": 184,
+      "year": 2236,
+      "month": 9,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil are en route to Earth in the Bellerophon"
+    },
+    {
+      "id": 185,
+      "book": 3,
+      "chapter": "43",
+      "bookOrder": 185,
+      "timeOrder": 185,
+      "year": 2240,
+      "month": 3,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Icarus and Daedalus are approaching GL 877"
+    },
+    {
+      "id": 186,
+      "book": 3,
+      "chapter": "47",
+      "bookOrder": 178,
+      "timeOrder": 186,
+      "year": 2240,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Bill",
+        "Mario"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Bill, Riker, and Mario develop plans for surveillance of Others’ home system"
+    },
+    {
+      "id": 187,
+      "book": 3,
+      "chapter": "55",
+      "bookOrder": 188,
+      "timeOrder": 187,
+      "year": 2243,
+      "month": 12,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Bill's terraforming of Ragnarok has reached livability stage"
+    },
+    {
+      "id": 188,
+      "book": 3,
+      "chapter": "62",
+      "bookOrder": 194,
+      "timeOrder": 188,
+      "year": 2244,
+      "month": 2,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "Howard and Bridget reside in floating city on Big Top (KKP’s parent planet); they discuss adopting kids"
+    },
+    {
+      "id": 189,
+      "book": 3,
+      "chapter": "45",
+      "bookOrder": 177,
+      "timeOrder": 189,
+      "year": 2247,
+      "month": 5,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques",
+        "Steve",
+        "Phineas",
+        "Ferb"
+      ],
+      "system": "HIP 84051",
+      "planet": "New Pav",
+      "city": "",
+      "description": "Jacques arrives ahead of Pavs (Phineas and Ferb controlling colony ships) at HIP 84051-2"
+    },
+    {
+      "id": 190,
+      "book": 3,
+      "chapter": "49",
+      "bookOrder": 181,
+      "timeOrder": 190,
+      "year": 2248,
+      "month": 11,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Mario"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Mario updates Riker on surveillance of Others"
+    },
+    {
+      "id": 191,
+      "book": 3,
+      "chapter": "52",
+      "bookOrder": 184,
+      "timeOrder": 191,
+      "year": 2252,
+      "month": 2,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Last large farm on Earth fails,"
+    },
+    {
+      "id": 192,
+      "book": 3,
+      "chapter": "48",
+      "bookOrder": 179,
+      "timeOrder": 192,
+      "year": 2256,
+      "month": 7,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques",
+        "Phineas",
+        "Ferb"
+      ],
+      "system": "HIP 84051",
+      "planet": "New Pav",
+      "city": "",
+      "description": "Jacques helps Pavs colonize New Pav"
+    },
+    {
+      "id": 193,
+      "book": 3,
+      "chapter": "54",
+      "bookOrder": 187,
+      "timeOrder": 193,
+      "year": 2257,
+      "month": 3,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Riker attends Justin's 75th birthday party"
+    },
+    {
+      "id": 194,
+      "book": 3,
+      "chapter": "57",
+      "bookOrder": 189,
+      "timeOrder": 194,
+      "year": 2257,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Bill",
+        "Oliver",
+        "Jacques",
+        "Garfield",
+        "Thor",
+        "Claude"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Others detected approaching Sol, Herschel and Neil arrive at Sol"
+    },
+    {
+      "id": 195,
+      "book": 3,
+      "chapter": "58",
+      "bookOrder": 190,
+      "timeOrder": 195,
+      "year": 2257,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Herschel, Neil, and Riker discuss the evacuation of Earth"
+    },
+    {
+      "id": 196,
+      "book": 3,
+      "chapter": "60",
+      "bookOrder": 192,
+      "timeOrder": 196,
+      "year": 2257,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Bill",
+        "Thor",
+        "Garfield"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "The Battle for Terra begins"
+    },
+    {
+      "id": 197,
+      "book": 3,
+      "chapter": "63",
+      "bookOrder": 195,
+      "timeOrder": 197,
+      "year": 2257,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Will Riker",
+        "Bill"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil arrive at Earth, Herschel comes up with plan to save all remaining humans, begins collecting them"
+    },
+    {
+      "id": 198,
+      "book": 3,
+      "chapter": "64",
+      "bookOrder": 196,
+      "timeOrder": 198,
+      "year": 2257,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Bill",
+        "Thor",
+        "Garfield",
+        "Hannibal"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Battle with Others continues"
+    },
+    {
+      "id": 199,
+      "book": 3,
+      "chapter": "65",
+      "bookOrder": 197,
+      "timeOrder": 199,
+      "year": 2257,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Will Riker",
+        "Bill"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Collection of humans at Sol continues"
+    },
+    {
+      "id": 200,
+      "book": 3,
+      "chapter": "66",
+      "bookOrder": 198,
+      "timeOrder": 200,
+      "year": 2257,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Will Riker",
+        "Thor"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Battle with Others continues"
+    },
+    {
+      "id": 201,
+      "book": 3,
+      "chapter": "67",
+      "bookOrder": 199,
+      "timeOrder": 201,
+      "year": 2257,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Others kill Cuban enclave, Herschel and Neil finish evacuating Earth"
+    },
+    {
+      "id": 202,
+      "book": 3,
+      "chapter": "68",
+      "bookOrder": 200,
+      "timeOrder": 202,
+      "year": 2257,
+      "month": 4,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Bill",
+        "Thor",
+        "Hannibal"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Battle with Others ends"
+    },
+    {
+      "id": 203,
+      "book": 3,
+      "chapter": "71",
+      "bookOrder": 202,
+      "timeOrder": 203,
+      "year": 2257,
+      "month": 4,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Bill",
+        "Will Riker"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Post-battle updates, Herschel and Neil drop non-stasis humans back on Earth"
+    },
+    {
+      "id": 204,
+      "book": 3,
+      "chapter": "70",
+      "bookOrder": 203,
+      "timeOrder": 204,
+      "year": 2257,
+      "month": 4,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Gliese 877",
+      "planet": "",
+      "city": "",
+      "description": "Icarus and Daedalus destroy GL 877, Others’ home star"
+    },
+    {
+      "id": 205,
+      "book": 3,
+      "chapter": "74",
+      "bookOrder": 206,
+      "timeOrder": 205,
+      "year": 2257,
+      "month": 4,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques",
+        "Ferb"
+      ],
+      "system": "HIP 84051",
+      "planet": "New Pav",
+      "city": "",
+      "description": "Jacques updates Pavs on the defeat of the Others"
+    },
+    {
+      "id": 206,
+      "book": 3,
+      "chapter": "73",
+      "bookOrder": 205,
+      "timeOrder": 206,
+      "year": 2258,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Thor",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "At Thor's suggestion, the Bobs discuss formally announcing that they are not, collectively, humanity's slaves"
+    },
+    {
+      "id": 207,
+      "book": 3,
+      "chapter": "75",
+      "bookOrder": 207,
+      "timeOrder": 207,
+      "year": 2259,
+      "month": 1,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil leave Sol with the rest of humanity, heading for 82 Eridani"
+    },
+    {
+      "id": 208,
+      "book": 3,
+      "chapter": "76",
+      "bookOrder": 208,
+      "timeOrder": 208,
+      "year": 2263,
+      "month": 10,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Harvey"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "Las Vegas",
+      "description": "Bob returns to Earth for a pilgrimage and visits Las Vegas before embarking on a journey"
+    },
+    {
+      "id": 209,
+      "book": 4,
+      "chapter": "2",
+      "bookOrder": 210,
+      "timeOrder": 209,
+      "year": 2296,
+      "month": 1,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Luke",
+        "Marvin"
+      ],
+      "system": "Delta Eridani",
+      "planet": "Eden",
+      "city": "",
+      "description": "Heaven's River begins. Bob departs Delta Eridani following Bender's original course, diverts to Eta Leporis when he sees possible signs of a megastructure."
+    },
+    {
+      "id": 210,
+      "book": 5,
+      "chapter": "1",
+      "bookOrder": 283,
+      "timeOrder": 210,
+      "year": 2309,
+      "month": 3,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Daedalus and Icarus are en route to Sagittarius A*"
+    },
+    {
+      "id": 211,
+      "book": 5,
+      "chapter": "3",
+      "bookOrder": 295,
+      "timeOrder": 211,
+      "year": 2312,
+      "month": 6,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Daedalus finds something in a passing system; Icarus's GUPPI learns some body language on its own initiative"
+    },
+    {
+      "id": 212,
+      "book": 5,
+      "chapter": "5",
+      "bookOrder": 285,
+      "timeOrder": 212,
+      "year": 2320,
+      "month": 9,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Icarus and Daedalus find a technologically-advanced, but abandoned, system"
+    },
+    {
+      "id": 213,
+      "book": 5,
+      "chapter": "8",
+      "bookOrder": 286,
+      "timeOrder": 213,
+      "year": 2320,
+      "month": 9,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae discover a wormhole network"
+    },
+    {
+      "id": 214,
+      "book": 5,
+      "chapter": "12",
+      "bookOrder": 287,
+      "timeOrder": 214,
+      "year": 2320,
+      "month": 9,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae figure out addressing scheme for the wormhole network"
+    },
+    {
+      "id": 215,
+      "book": 5,
+      "chapter": "14",
+      "bookOrder": 288,
+      "timeOrder": 215,
+      "year": 2321,
+      "month": 4,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Wormhole Network",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae continue mapping the wormhole network hubs, find the center, but still haven't encountered any other living civilizations"
+    },
+    {
+      "id": 216,
+      "book": 5,
+      "chapter": "18",
+      "bookOrder": 289,
+      "timeOrder": 216,
+      "year": 2321,
+      "month": 7,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Wormhole Network",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae find more uninhabited planets with abandoned cities"
+    },
+    {
+      "id": 217,
+      "book": 5,
+      "chapter": "24",
+      "bookOrder": 290,
+      "timeOrder": 217,
+      "year": 2321,
+      "month": 8,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Wormhole Network",
+      "planet": "",
+      "city": "",
+      "description": "Surveying more abandoned planets"
+    },
+    {
+      "id": 218,
+      "book": 5,
+      "chapter": "28",
+      "bookOrder": 291,
+      "timeOrder": 218,
+      "year": 2321,
+      "month": 8,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Hub Zero",
+      "planet": "",
+      "city": "",
+      "description": "After passing through a wormhole, Ick and Dae are caught in a tractor beam by unmanned ships in an empty system with only one other gate"
+    },
+    {
+      "id": 219,
+      "book": 5,
+      "chapter": "37",
+      "bookOrder": 292,
+      "timeOrder": 219,
+      "year": 2321,
+      "month": 8,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus",
+        "Gunther"
+      ],
+      "system": "Sentry System",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae establish rudimentary communication with the AMI-controlled ships and are allowed to leave, taking the derelict alien probe with them"
+    },
+    {
+      "id": 220,
+      "book": 5,
+      "chapter": "43",
+      "bookOrder": 293,
+      "timeOrder": 220,
+      "year": 2321,
+      "month": 10,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus",
+        "Gunther"
+      ],
+      "system": "Centaurvania",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae succeed in repairing and communicating with the alien probe (Gunther), a replicant from a species they dub Centaurs; the three depart for Gunther's homeworld outside the wormhole network"
+    },
+    {
+      "id": 221,
+      "book": 5,
+      "chapter": "48",
+      "bookOrder": 294,
+      "timeOrder": 221,
+      "year": 2329,
+      "month": 1,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus",
+        "Gunther"
+      ],
+      "system": "Centaurvania",
+      "planet": "",
+      "city": "",
+      "description": "Ick, Dae, and Guther arrive at Centaurvania where civilization has collapsed; Ick and Dae build an autofactory for Gunther before they return to the wormhole network"
+    },
+    {
+      "id": 222,
+      "book": 5,
+      "chapter": "7",
+      "bookOrder": 297,
+      "timeOrder": 222,
+      "year": 2330,
+      "month": 1,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil are en route to Omicron2 Eridani to evacuate the Ever Onward humans"
+    },
+    {
+      "id": 223,
+      "book": 5,
+      "chapter": "10",
+      "bookOrder": 300,
+      "timeOrder": 223,
+      "year": 2330,
+      "month": 3,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "FAITH wins elections on Vulcan; Neil and Herschel aboard the Bellerophon are on the way to pick up colonists"
+    },
+    {
+      "id": 224,
+      "book": 4,
+      "chapter": "3.1",
+      "bookOrder": 211,
+      "timeOrder": 224,
+      "year": 2331,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Bob arrives at Eta Leporis and sets up in the Oort Cloud."
+    },
+    {
+      "id": 225,
+      "book": 4,
+      "chapter": "3.2",
+      "bookOrder": 212,
+      "timeOrder": 225,
+      "year": 2331,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Jeremy",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Moot",
+      "city": "",
+      "description": "Jeremy accosts Bob at a moot: replicative drift is becoming a concern; Bob's GUPPI shows signs of nascent individuation"
+    },
+    {
+      "id": 226,
+      "book": 4,
+      "chapter": "3.3",
+      "bookOrder": 213,
+      "timeOrder": 226,
+      "year": 2331,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "82 Eridani",
+      "planet": "Valhalla",
+      "city": "",
+      "description": "Bob visits Riker at Valhalla and discusses his retirement from Sol, terraforming Valhalla, Morlock (Jeremy), and replicative drift."
+    },
+    {
+      "id": 227,
+      "book": 4,
+      "chapter": "3.4",
+      "bookOrder": 214,
+      "timeOrder": 227,
+      "year": 2331,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Scouts sent into Eta Leporis get destroyed by unknown crafts. Bob finds Bender's Heaven-2 Remains"
+    },
+    {
+      "id": 228,
+      "book": 4,
+      "chapter": "1",
+      "bookOrder": 209,
+      "timeOrder": 228,
+      "year": 2331,
+      "month": 11,
+      "bob": "Jacques",
+      "replicants": [
+        "Jacques",
+        "Ferb"
+      ],
+      "system": "HIP 84051",
+      "planet": "New Pav",
+      "city": "",
+      "description": "Jacques finalizes sale of in-system autofactories to the Pav; Phineas is heading toward the Large Magellanic Cloud and Ferb is planning to leave the galaxy"
+    },
+    {
+      "id": 229,
+      "book": 4,
+      "chapter": "4",
+      "bookOrder": 215,
+      "timeOrder": 229,
+      "year": 2332,
+      "month": 10,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil"
+      ],
+      "system": "HIP 84051",
+      "planet": "New Pav",
+      "city": "",
+      "description": "After founding at least 5 new colonies, Herschel and Neil pick up raw materials at New Pav; they're considering taking the Bellerophon to set up a new colony far outside of human space, but need volunteers"
+    },
+    {
+      "id": 230,
+      "book": 4,
+      "chapter": "5",
+      "bookOrder": 216,
+      "timeOrder": 230,
+      "year": 2332,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Luke",
+        "Marvin",
+        "Bill"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Bob finds the wreckage of Bender's ship drifting out of the system, but his replicant matrix has been extracted"
+    },
+    {
+      "id": 231,
+      "book": 4,
+      "chapter": "6",
+      "bookOrder": 217,
+      "timeOrder": 231,
+      "year": 2333,
+      "month": 5,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Luke",
+        "Marvin",
+        "Bill",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Bill is concerned about Bob factions like Starfleet and The Skippies; Bob's scouts find the megastructure, a topopolis, and a dead world, likely the original home of the builders"
+    },
+    {
+      "id": 232,
+      "book": 4,
+      "chapter": "7",
+      "bookOrder": 218,
+      "timeOrder": 232,
+      "year": 2333,
+      "month": 6,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Conan"
+      ],
+      "system": "VIRT",
+      "planet": "Valhalla",
+      "city": "",
+      "description": "Will, now living on Valhalla, meets with Conan at Omicron2 Eridani; makes plans to set up a society for colonists who want to emigrate."
+    },
+    {
+      "id": 233,
+      "book": 4,
+      "chapter": "8.1",
+      "bookOrder": 219,
+      "timeOrder": 233,
+      "year": 2333,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Scouts perform SUDDAR recon on the megastructure."
+    },
+    {
+      "id": 234,
+      "book": 4,
+      "chapter": "8.2",
+      "bookOrder": 220,
+      "timeOrder": 234,
+      "year": 2333,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bob presents at the moot and gets volunteers (including the Borg, the Gamers, and the Skippies)"
+    },
+    {
+      "id": 235,
+      "book": 4,
+      "chapter": "9",
+      "bookOrder": 221,
+      "timeOrder": 235,
+      "year": 2333,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Garfield",
+        "Gandalf",
+        "Hugh",
+        "Locutus"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bob and co. make plans to infiltrate the megastructure, gather information on the local culture/language, and build androids"
+    },
+    {
+      "id": 236,
+      "book": 4,
+      "chapter": "10",
+      "bookOrder": 222,
+      "timeOrder": 236,
+      "year": 2333,
+      "month": 9,
+      "bob": "Herschel",
+      "replicants": [
+        "Herscehl",
+        "Neil"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Herschel and Neil discuss plans and reach out to the Ever Onward society"
+    },
+    {
+      "id": 237,
+      "book": 4,
+      "chapter": "11",
+      "bookOrder": 223,
+      "timeOrder": 237,
+      "year": 2333,
+      "month": 10,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Garfield",
+        "Randal",
+        "Gandalf"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "With the help of the gamers, Bob's spy drones sneak into Heaven's River"
+    },
+    {
+      "id": 238,
+      "book": 4,
+      "chapter": "12.1",
+      "bookOrder": 224,
+      "timeOrder": 238,
+      "year": 2333,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "",
+      "city": "",
+      "description": "The Skippies survey describes the Quinlans, the residents of Heaven's River; Bridget joins the team;"
+    },
+    {
+      "id": 239,
+      "book": 4,
+      "chapter": "12.2",
+      "bookOrder": 225,
+      "timeOrder": 239,
+      "year": 2333,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Bridget",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Moot",
+      "city": "",
+      "description": "Starfleet makes a veiled threat at the Moot"
+    },
+    {
+      "id": 240,
+      "book": 4,
+      "chapter": "13",
+      "bookOrder": 226,
+      "timeOrder": 240,
+      "year": 2333,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "",
+      "description": "Marcus gives Bridget and Howard a demonstration of aquatic mannies on Poseidon"
+    },
+    {
+      "id": 241,
+      "book": 4,
+      "chapter": "14",
+      "bookOrder": 227,
+      "timeOrder": 241,
+      "year": 2334,
+      "month": 4,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Garfield",
+        "Gandalf",
+        "Hugh",
+        "Locutus",
+        "Bridget"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Planning the expedition to search for Bender"
+    },
+    {
+      "id": 242,
+      "book": 4,
+      "chapter": "15",
+      "bookOrder": 228,
+      "timeOrder": 242,
+      "year": 2334,
+      "month": 5,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Quin",
+      "city": "",
+      "description": "Bob and Bridget field test the mannies on Quin"
+    },
+    {
+      "id": 243,
+      "book": 4,
+      "chapter": "16",
+      "bookOrder": 229,
+      "timeOrder": 243,
+      "year": 2334,
+      "month": 5,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Stephen Gilligan",
+        "Howard"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Will meets with Prof. Stephen Gilligan, an expert on megastructures, at the Vulcan Post-Life Arcology"
+    },
+    {
+      "id": 244,
+      "book": 4,
+      "chapter": "17",
+      "bookOrder": 230,
+      "timeOrder": 244,
+      "year": 2334,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Garfield",
+        "Bill",
+        "Bridget",
+        "Gandalf",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "",
+      "description": "First Day in Heaven's River"
+    },
+    {
+      "id": 245,
+      "book": 4,
+      "chapter": "18",
+      "bookOrder": 231,
+      "timeOrder": 245,
+      "year": 2334,
+      "month": 6,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Howard"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Quin",
+      "city": "",
+      "description": "Will and Howard use the mannies on Quin"
+    },
+    {
+      "id": 246,
+      "book": 4,
+      "chapter": "19",
+      "bookOrder": 232,
+      "timeOrder": 246,
+      "year": 2334,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Garack's Spine",
+      "description": "Bob draws the attention of the constabulary in Garack's Spine"
+    },
+    {
+      "id": 247,
+      "book": 4,
+      "chapter": "20",
+      "bookOrder": 233,
+      "timeOrder": 247,
+      "year": 2334,
+      "month": 7,
+      "bob": "Marcus",
+      "replicants": [
+        "Marcus"
+      ],
+      "system": "Eta Cassiopeiae A",
+      "planet": "Poseidon",
+      "city": "New Thark",
+      "description": "Marcus cautions the Poseiden authorities about Starfleet's threats"
+    },
+    {
+      "id": 248,
+      "book": 4,
+      "chapter": "21",
+      "bookOrder": 234,
+      "timeOrder": 248,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Galen Town",
+      "description": "Bob and crew get involved in a fight between the resistance and administration in Galen Town; talk of scattering"
+    },
+    {
+      "id": 249,
+      "book": 4,
+      "chapter": "22",
+      "bookOrder": 235,
+      "timeOrder": 249,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Galen Town",
+      "description": "Unable to find Skeeve, the expedition team is chased out of town"
+    },
+    {
+      "id": 250,
+      "book": 4,
+      "chapter": "23",
+      "bookOrder": 236,
+      "timeOrder": 250,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Tim",
+        "Vern",
+        "Kevin",
+        "Gandalf",
+        "Pete"
+      ],
+      "system": "VIRT",
+      "planet": "D&D",
+      "city": "",
+      "description": "After playing D&D in virt, Gandalf informs Bill the gamers are done helping with the expedition"
+    },
+    {
+      "id": 251,
+      "book": 4,
+      "chapter": "24.1",
+      "bookOrder": 237,
+      "timeOrder": 251,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bob and Hugh discuss the expedition; Bill and Bob discuss fragmentation among the Bobs"
+    },
+    {
+      "id": 252,
+      "book": 4,
+      "chapter": "24.2",
+      "bookOrder": 238,
+      "timeOrder": 252,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "Valhalla",
+      "city": "",
+      "description": "Will and Bob discuss fragmentation among the Bobs"
+    },
+    {
+      "id": 253,
+      "book": 4,
+      "chapter": "25",
+      "bookOrder": 239,
+      "timeOrder": 253,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Elbow",
+      "description": "Bob and co. are spotted as soon as they arrive in Elbow, but manage to escape back to the river, cross segments, and take passage on a barge"
+    },
+    {
+      "id": 254,
+      "book": 4,
+      "chapter": "26",
+      "bookOrder": 240,
+      "timeOrder": 254,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Unauthorized login attempts on Bobiverse routers, stations, autofactories"
+    },
+    {
+      "id": 255,
+      "book": 4,
+      "chapter": "27",
+      "bookOrder": 241,
+      "timeOrder": 255,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Conversation with other sabatarians; arrive in Three Lagoons; Bob loses contact with Bridge, Bill, and Garfield"
+    },
+    {
+      "id": 256,
+      "book": 4,
+      "chapter": "28",
+      "bookOrder": 242,
+      "timeOrder": 256,
+      "year": 2334,
+      "month": 7,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "United Federation of Sentients council meeting; proposal floated to colonize any systems surrounding New Pav to block them from expansion"
+    },
+    {
+      "id": 257,
+      "book": 4,
+      "chapter": "29",
+      "bookOrder": 243,
+      "timeOrder": 257,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh",
+        "Bridget"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Bob realizes he's lost connection to BobNet; manages to relocate the mannies to safety; Hugh offers to come help"
+    },
+    {
+      "id": 258,
+      "book": 4,
+      "chapter": "30",
+      "bookOrder": 244,
+      "timeOrder": 258,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Lenny",
+        "Hugh"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Moot",
+      "city": "",
+      "description": "Starfleet claims credit for attack that's brought down large portions of BobNet; Hugh helps bill audit station and autofactory source code"
+    },
+    {
+      "id": 259,
+      "book": 4,
+      "chapter": "31",
+      "bookOrder": 245,
+      "timeOrder": 259,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Garfield",
+        "Hugh",
+        "Bill",
+        "Bridget"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Using comm relay, expedition team discusses search strategies; Bridget touches on the closest continuer hypothesis for backups"
+    },
+    {
+      "id": 260,
+      "book": 4,
+      "chapter": "32",
+      "bookOrder": 246,
+      "timeOrder": 260,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Bill",
+        "Garfield",
+        "Hugh"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Bob lets himself be captured at Three Lagoons"
+    },
+    {
+      "id": 261,
+      "book": 4,
+      "chapter": "33",
+      "bookOrder": 247,
+      "timeOrder": 261,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Lenny",
+        "Thor"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Starfleet offers to restore communications if the others agree to stop interfering with biologicals"
+    },
+    {
+      "id": 262,
+      "book": 4,
+      "chapter": "34",
+      "bookOrder": 248,
+      "timeOrder": 262,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bender"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Bob is interrogated by Natasha; finally makes contact with Bender over radio"
+    },
+    {
+      "id": 263,
+      "book": 4,
+      "chapter": "1",
+      "bookOrder": 249,
+      "timeOrder": 263,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bender",
+        "Garfield",
+        "Bridget"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Bob escapes from Natasha's with the radio; Bender shares details about the resistance before being disconnected"
+    },
+    {
+      "id": 264,
+      "book": 4,
+      "chapter": "2",
+      "bookOrder": 250,
+      "timeOrder": 264,
+      "year": 2334,
+      "month": 7,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker",
+        "Stephen Gilligan"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "Will visits Stephen, narrows down Bender's likely location"
+    },
+    {
+      "id": 265,
+      "book": 4,
+      "chapter": "3",
+      "bookOrder": 251,
+      "timeOrder": 265,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Three Lagoons",
+      "description": "Bob avoids capture while moving further from Natasha's"
+    },
+    {
+      "id": 266,
+      "book": 4,
+      "chapter": "4",
+      "bookOrder": 252,
+      "timeOrder": 266,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bill discover that Starfleet rootkitted the autofactory standard image a decade ago; Garfield is skeptical; Will is concerned how humans will react"
+    },
+    {
+      "id": 267,
+      "book": 4,
+      "chapter": "5",
+      "bookOrder": 253,
+      "timeOrder": 267,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "",
+      "description": "Hugh transports himself to Eta Leporis; explains the Skippies' research on cloning, closest continuers, and replicative drift"
+    },
+    {
+      "id": 268,
+      "book": 4,
+      "chapter": "6",
+      "bookOrder": 254,
+      "timeOrder": 268,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Starfleet accounts in human space are frozen and accesses removed; Starfleet appears to be clustered toward the Perseus Transit"
+    },
+    {
+      "id": 269,
+      "book": 4,
+      "chapter": "7",
+      "bookOrder": 255,
+      "timeOrder": 269,
+      "year": 2334,
+      "month": 7,
+      "bob": "Claude",
+      "replicants": [
+        "Claude"
+      ],
+      "system": "Gamma Pavonis",
+      "planet": "Newholme",
+      "city": "",
+      "description": "The Battle of Newholme in Gamma Pavonis; attempted arrest of Claude and seizure of Bobiverse assets"
+    },
+    {
+      "id": 270,
+      "book": 4,
+      "chapter": "8",
+      "bookOrder": 256,
+      "timeOrder": 270,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Cedar Rapids",
+      "description": "Bob continues the search in Cedar Rapids; Bob suspects Hugh is hiding something"
+    },
+    {
+      "id": 271,
+      "book": 4,
+      "chapter": "9",
+      "bookOrder": 257,
+      "timeOrder": 271,
+      "year": 2334,
+      "month": 7,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "UFS Council",
+      "planet": "Pangea",
+      "city": "",
+      "description": "The Pangean Navy destroys Starfleet-controlled assets in their system; UFS representatives discuss severing ties with the Bobiverse; Howard helping other Bobs protect their monetary assets"
+    },
+    {
+      "id": 272,
+      "book": 4,
+      "chapter": "10",
+      "bookOrder": 258,
+      "timeOrder": 272,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Locutus"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "",
+      "description": "Bob gains access to the train station"
+    },
+    {
+      "id": 273,
+      "book": 4,
+      "chapter": "11",
+      "bookOrder": 259,
+      "timeOrder": 273,
+      "year": 2334,
+      "month": 7,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "UFS Council",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Romulus preemptively nukes local autofactories; more threats to the Bobiverse"
+    },
+    {
+      "id": 274,
+      "book": 4,
+      "chapter": "12",
+      "bookOrder": 260,
+      "timeOrder": 274,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Hugh",
+        "Bender"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Halep's Ending",
+      "description": "Bob travels by train to Halep's Ending, sneaks into the nearby resistance hideout, and finds Bender's matrix; Bill no longer believes Starfleet did the actual hacking; Bender reveals the Administrator is a true Artificial Intelligence"
+    },
+    {
+      "id": 275,
+      "book": 4,
+      "chapter": "13",
+      "bookOrder": 261,
+      "timeOrder": 275,
+      "year": 2334,
+      "month": 7,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Will Riker"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Will describes the Fargo and his plan to transport the Ever Onward humans to distant planets; proposes that Bellerophon follow with colonists; Herschel and Neil have been working on advanced manny designs"
+    },
+    {
+      "id": 276,
+      "book": 4,
+      "chapter": "14",
+      "bookOrder": 262,
+      "timeOrder": 276,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Nirvana River System",
+      "description": "Bob is pursued after escaping with Bender's matrix;"
+    },
+    {
+      "id": 277,
+      "book": 4,
+      "chapter": "15",
+      "bookOrder": 263,
+      "timeOrder": 277,
+      "year": 2334,
+      "month": 7,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "Howard is frustrated by the UFS response to Starfleet"
+    },
+    {
+      "id": 278,
+      "book": 4,
+      "chapter": "16",
+      "bookOrder": 264,
+      "timeOrder": 278,
+      "year": 2334,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Beetle Juice",
+      "description": "Bob takes a job as a deckhand and hides Bender as cargo; Meets Theresa, a retired Quinlan professor"
+    },
+    {
+      "id": 279,
+      "book": 4,
+      "chapter": "17",
+      "bookOrder": 265,
+      "timeOrder": 279,
+      "year": 2334,
+      "month": 8,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Tim",
+        "Vern",
+        "Kevin",
+        "Gandalf",
+        "Pete"
+      ],
+      "system": "VIRT",
+      "planet": "D&D",
+      "city": "",
+      "description": "Kevin unscrupulously betrays Bill in another game of D&D; Gandalf is not as concerned about replicative drift"
+    },
+    {
+      "id": 280,
+      "book": 4,
+      "chapter": "18",
+      "bookOrder": 266,
+      "timeOrder": 280,
+      "year": 2334,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Orchard River",
+      "description": "Bob and Theresa discuss moral philosophy; Snidely tries to get Bob in trouble; Theresa realizes Bob has a secret"
+    },
+    {
+      "id": 281,
+      "book": 4,
+      "chapter": "19",
+      "bookOrder": 267,
+      "timeOrder": 281,
+      "year": 2334,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard:Bridget"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "Ex-human replicants fund an effort to recall an anti-replicant Senator; Howard and Bridget plan an expedition to a new world discovered by Mario"
+    },
+    {
+      "id": 282,
+      "book": 4,
+      "chapter": "20.1",
+      "bookOrder": 268,
+      "timeOrder": 282,
+      "year": 2334,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Misty Falls",
+      "description": "Theresa saves Bob from getting caught; Bob puts Bender in a shipping container and joins another crew"
+    },
+    {
+      "id": 283,
+      "book": 4,
+      "chapter": "20.2",
+      "bookOrder": 269,
+      "timeOrder": 283,
+      "year": 2334,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Six Hills",
+      "description": "Bob is finally arrested and gets separated from Bender's matrix."
+    },
+    {
+      "id": 284,
+      "book": 4,
+      "chapter": "21",
+      "bookOrder": 270,
+      "timeOrder": 284,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Charles"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Charles is leading the Earth Rehabilitation Project, scanning DNA of extinct animals and re-warming the Earth"
+    },
+    {
+      "id": 285,
+      "book": 4,
+      "chapter": "22",
+      "bookOrder": 271,
+      "timeOrder": 285,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh",
+        "Howard",
+        "Bridget",
+        "Garfield"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Six Hills",
+      "description": "Bob escapes from jail in Six Hills and catches up with Bender; hides near the shore in back of a badger's den"
+    },
+    {
+      "id": 286,
+      "book": 4,
+      "chapter": "23",
+      "bookOrder": 272,
+      "timeOrder": 286,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh",
+        "Bridget",
+        "Will Riker"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Nirvana River System",
+      "description": "Hugh and Bob meet up and slowly make their way downriver"
+    },
+    {
+      "id": 287,
+      "book": 4,
+      "chapter": "24",
+      "bookOrder": 273,
+      "timeOrder": 287,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Lenny"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Lenny suggests that Starfleet is acting to prevent an existential threat to the Bobiverse"
+    },
+    {
+      "id": 288,
+      "book": 4,
+      "chapter": "25",
+      "bookOrder": 274,
+      "timeOrder": 288,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Nirvana River System",
+      "description": "Hugh and Bob continue toward Garack's Spine"
+    },
+    {
+      "id": 289,
+      "book": 4,
+      "chapter": "26",
+      "bookOrder": 275,
+      "timeOrder": 289,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Will Riker",
+        "Oliver"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "The humans continue to divest their infrastructure from the Bobs; USF votes to claim and garrison system surrounding New Pav"
+    },
+    {
+      "id": 290,
+      "book": 4,
+      "chapter": "27",
+      "bookOrder": 276,
+      "timeOrder": 290,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Garack's Spine",
+      "description": "Hugh and Bob arrive back in Garack's Spine, but Hugh is captured; Bob heads toward the exit"
+    },
+    {
+      "id": 291,
+      "book": 4,
+      "chapter": "28",
+      "bookOrder": 277,
+      "timeOrder": 291,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Lenny",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Starfleet claims victory, releases all remaining captured assets, and provides a map of their new territory; Lenny states they had an opportunity and made a choice"
+    },
+    {
+      "id": 292,
+      "book": 4,
+      "chapter": "29",
+      "bookOrder": 278,
+      "timeOrder": 292,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Hugh",
+        "Anek"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Garack's Spine",
+      "description": "Bob is captured with Bender's matrix; Hugh negotiates with Anek, the Quinlan AI; Anek informs the population of Heaven's River that they will no longer be restricted"
+    },
+    {
+      "id": 293,
+      "book": 4,
+      "chapter": "30",
+      "bookOrder": 279,
+      "timeOrder": 293,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bender",
+        "Hugh",
+        "Bill",
+        "Garflield",
+        "Will Riker",
+        "Bridget",
+        "Stephen Gilligan"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Oort Cloud",
+      "city": "",
+      "description": "Bender is reactivated on Bob's ship; Hugh agreed to give SUDDAR, SURGE, and SCUT tech to Anek in exchange for knowledge of how to build true AI and other Quinlan Tech; Stephen visits Heaven's River with Bridget"
+    },
+    {
+      "id": 294,
+      "book": 4,
+      "chapter": "31",
+      "bookOrder": 280,
+      "timeOrder": 294,
+      "year": 2334,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Bob",
+        "Howard",
+        "Will Riker",
+        "Garflield",
+        "Hugh",
+        "Anek",
+        "Thor"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Anek visits the Moot, plans future Quinlan colonies; the Bobiverse is further fractured"
+    },
+    {
+      "id": 295,
+      "book": 4,
+      "chapter": "32",
+      "bookOrder": 281,
+      "timeOrder": 295,
+      "year": 2334,
+      "month": 10,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Will Riker",
+        "Garfield",
+        "Bridget",
+        "Stephen Gilligan"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bill believes The Skippies supported the Starfleet insurrection to get Hugh into Heaven's River; concerns about the aggressive nature of Quinlans and Anek's actions; the Pav are planning an expedition back to their homeworld"
+    },
+    {
+      "id": 296,
+      "book": 4,
+      "chapter": "33",
+      "bookOrder": 282,
+      "timeOrder": 296,
+      "year": 2334,
+      "month": 12,
+      "bob": "Bob",
+      "replicants": [
+        "Bob"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Heaven's River",
+      "city": "Misty Falls",
+      "description": "Bob visits an aging Theresa at her home in Misty Falls"
+    },
+    {
+      "id": 297,
+      "book": 5,
+      "chapter": "2",
+      "bookOrder": 284,
+      "timeOrder": 297,
+      "year": 2336,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Not Till We Are Lost begins; Call from Hugh; Garfield has set up his own skunk works in Alpha Centauri"
+    },
+    {
+      "id": 298,
+      "book": 5,
+      "chapter": "4",
+      "bookOrder": 296,
+      "timeOrder": 298,
+      "year": 2336,
+      "month": 2,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Anek"
+      ],
+      "system": "82 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "En route to 82 Eridani; Anek is concerned about the Skippies' new AI"
+    },
+    {
+      "id": 299,
+      "book": 5,
+      "chapter": "6",
+      "bookOrder": 299,
+      "timeOrder": 299,
+      "year": 2336,
+      "month": 2,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Fearless Leader"
+      ],
+      "system": "Skippyland",
+      "planet": "",
+      "city": "",
+      "description": "The Skippies launch JOVAH 2.0 - Thoth"
+    },
+    {
+      "id": 300,
+      "book": 5,
+      "chapter": "9",
+      "bookOrder": 298,
+      "timeOrder": 300,
+      "year": 2336,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Will Riker",
+        "Garfield",
+        "Bob"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Thoth becomes conscious, starts trying to negotiate for its freedom"
+    },
+    {
+      "id": 301,
+      "book": 5,
+      "chapter": "11",
+      "bookOrder": 301,
+      "timeOrder": 301,
+      "year": 2336,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bill is frustrated trying to work out FTL travel"
+    },
+    {
+      "id": 302,
+      "book": 5,
+      "chapter": "13",
+      "bookOrder": 302,
+      "timeOrder": 302,
+      "year": 2337,
+      "month": 2,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Will Riker",
+        "Fake Hugh"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "All connections to Skippyland go down; Hugh's restored backup reveals that Thoth escaped the virtual as well as its hints about FTL"
+    },
+    {
+      "id": 303,
+      "book": 5,
+      "chapter": "15",
+      "bookOrder": 303,
+      "timeOrder": 303,
+      "year": 2337,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Hugh's backup revealed to be a fake (Thoth?) and to have escaped in a latest-version Heaven vessel"
+    },
+    {
+      "id": 304,
+      "book": 5,
+      "chapter": "17",
+      "bookOrder": 304,
+      "timeOrder": 304,
+      "year": 2337,
+      "month": 3,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Garfield",
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Hugh suspects Fake Hugh is just a minion of Thoth, likely on the way to Skippy space to physcially free the AI"
+    },
+    {
+      "id": 305,
+      "book": 5,
+      "chapter": "19",
+      "bookOrder": 305,
+      "timeOrder": 305,
+      "year": 2337,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hannah Turnbull"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Bill consults Prof. Hannah Turnbull about his FTL theories; she suggests his theoretical work is stuck, but that it might have a numerical solution"
+    },
+    {
+      "id": 306,
+      "book": 5,
+      "chapter": "21",
+      "bookOrder": 306,
+      "timeOrder": 306,
+      "year": 2337,
+      "month": 4,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Garfield"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Hugh agrees to run Bill's FTL simulations on Jova 1.0"
+    },
+    {
+      "id": 307,
+      "book": 5,
+      "chapter": "52.1",
+      "bookOrder": 307,
+      "timeOrder": 307,
+      "year": 2337,
+      "month": 7,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Hub Zero",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae return to the network."
+    },
+    {
+      "id": 308,
+      "book": 5,
+      "chapter": "52.2",
+      "bookOrder": 308,
+      "timeOrder": 308,
+      "year": 2337,
+      "month": 7,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae decide to do a deeper investigation of Roanoke, the first abandoned world they had encountered"
+    },
+    {
+      "id": 309,
+      "book": 5,
+      "chapter": "54",
+      "bookOrder": 309,
+      "timeOrder": 309,
+      "year": 2337,
+      "month": 8,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus",
+        "Mario"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae study the lost civilization at Roanoke; no indication of why they left or where they went"
+    },
+    {
+      "id": 310,
+      "book": 5,
+      "chapter": "27",
+      "bookOrder": 321,
+      "timeOrder": 310,
+      "year": 2337,
+      "month": 10,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Garfield"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Hugh provides Bill with preliminary results; Bill brings Garfield to his FTL research station"
+    },
+    {
+      "id": 311,
+      "book": 5,
+      "chapter": "56.1",
+      "bookOrder": 311,
+      "timeOrder": 311,
+      "year": 2338,
+      "month": 1,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Roanoke",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae learned the Roanokian language"
+    },
+    {
+      "id": 312,
+      "book": 5,
+      "chapter": "56.2",
+      "bookOrder": 312,
+      "timeOrder": 312,
+      "year": 2338,
+      "month": 1,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Hub Zero",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae learn from the sentries in Hub Zero that all member races passed through the far gate ~2100 years ago"
+    },
+    {
+      "id": 313,
+      "book": 5,
+      "chapter": "60.1",
+      "bookOrder": 313,
+      "timeOrder": 313,
+      "year": 2338,
+      "month": 2,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Wormhole Network",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae stumble upon an automated convoy delivering antimatter and follow it back to the source."
+    },
+    {
+      "id": 314,
+      "book": 5,
+      "chapter": "60.2",
+      "bookOrder": 314,
+      "timeOrder": 314,
+      "year": 2338,
+      "month": 2,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Central Antimatter Works",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae find an antimatter fountain. They only 7 light years from Sagittarius A*; first mention of the Pan Galactic Federation"
+    },
+    {
+      "id": 315,
+      "book": 5,
+      "chapter": "20",
+      "bookOrder": 315,
+      "timeOrder": 315,
+      "year": 2339,
+      "month": 8,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "BSC 142",
+      "planet": "BSC 142 C",
+      "city": "",
+      "description": "Will is exploring new systems on the Nostromo, but staying in contact with Bobnet, dropping SCUT relays along the way"
+    },
+    {
+      "id": 316,
+      "book": 5,
+      "chapter": "16",
+      "bookOrder": 316,
+      "timeOrder": 316,
+      "year": 2340,
+      "month": 3,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Anek",
+        "Theresa"
+      ],
+      "system": "Eta Leporis",
+      "planet": "Quin",
+      "city": "",
+      "description": "Theresa dies and is replicated"
+    },
+    {
+      "id": 317,
+      "book": 5,
+      "chapter": "49",
+      "bookOrder": 339,
+      "timeOrder": 317,
+      "year": 2341,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bridget",
+        "Anek",
+        "Rita"
+      ],
+      "system": "VIRT",
+      "planet": "Quinlan Moot",
+      "city": "",
+      "description": "The Quiniverse reaches 1000 residents"
+    },
+    {
+      "id": 318,
+      "book": 5,
+      "chapter": "32",
+      "bookOrder": 318,
+      "timeOrder": 318,
+      "year": 2342,
+      "month": 3,
+      "bob": "Ferb",
+      "replicants": [
+        "Ferb",
+        "George"
+      ],
+      "system": "Galactic North",
+      "planet": "",
+      "city": "",
+      "description": "North of the Galactic plain, Ferb interecepts radio updates from George, a Bob who apparently had the idea to leave the galaxy years earlier"
+    },
+    {
+      "id": 319,
+      "book": 5,
+      "chapter": "23",
+      "bookOrder": 319,
+      "timeOrder": 319,
+      "year": 2342,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "Bridgette is planning an expedition to Jabberwocky, home of the Dragons (flying monkeys); testing the Huey, a manny designed to be used by living humans"
+    },
+    {
+      "id": 320,
+      "book": 5,
+      "chapter": "26",
+      "bookOrder": 320,
+      "timeOrder": 320,
+      "year": 2342,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Xavier Charles"
+      ],
+      "system": "Gamma Pavonis",
+      "planet": "Newholme",
+      "city": "",
+      "description": "Dragon androids; Howard and Bridgette visit Newholme, which has taken an authoritarian turn"
+    },
+    {
+      "id": 321,
+      "book": 5,
+      "chapter": "22.1",
+      "bookOrder": 310,
+      "timeOrder": 321,
+      "year": 2342,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Theresa",
+        "Stephen Gilligan",
+        "Bill",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Theresa visits the Moot Pub; Stephen Gilligan negotiates with the Bob's about finding a system to build a megastructure."
+    },
+    {
+      "id": 322,
+      "book": 5,
+      "chapter": "22.2",
+      "bookOrder": 317,
+      "timeOrder": 322,
+      "year": 2342,
+      "month": 9,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "82 Eridani",
+      "planet": "Valhalla",
+      "city": "",
+      "description": "Will's building the Fargo, another colony ship, to help spread humanity; Bob tells Will he'd like to join him."
+    },
+    {
+      "id": 323,
+      "book": 5,
+      "chapter": "29.1",
+      "bookOrder": 322,
+      "timeOrder": 323,
+      "year": 2342,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "While on a Dragon manny (Dranny) test flight, Howard and Bridgette are chased by some sort of patrol"
+    },
+    {
+      "id": 324,
+      "book": 5,
+      "chapter": "25",
+      "bookOrder": 323,
+      "timeOrder": 324,
+      "year": 2342,
+      "month": 10,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Theresa",
+        "Anek"
+      ],
+      "system": "Heaven's River",
+      "planet": "",
+      "city": "",
+      "description": "Theresa welcomes the second Quinlan to the Quiniverse; Anek seems heavy handed in his modernizing of Quinlan society"
+    },
+    {
+      "id": 325,
+      "book": 5,
+      "chapter": "29.2",
+      "bookOrder": 325,
+      "timeOrder": 325,
+      "year": 2342,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "While on a Dragon manny (Dranny) test flight, Howard and Bridgette are chased by some sort of patrol"
+    },
+    {
+      "id": 326,
+      "book": 5,
+      "chapter": "30",
+      "bookOrder": 324,
+      "timeOrder": 326,
+      "year": 2342,
+      "month": 11,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Theresa"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Theresa reveals that a number of Quinlan replicants have decided to deactivate themselves"
+    },
+    {
+      "id": 327,
+      "book": 5,
+      "chapter": "31",
+      "bookOrder": 326,
+      "timeOrder": 327,
+      "year": 2342,
+      "month": 11,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "",
+      "description": "More Huey testing; Luddite protesters on Vulcan"
+    },
+    {
+      "id": 328,
+      "book": 5,
+      "chapter": "33",
+      "bookOrder": 327,
+      "timeOrder": 328,
+      "year": 2342,
+      "month": 12,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Vulcan",
+      "city": "New Landing",
+      "description": "The Hueys are ready public release, Luddie protests are increasing"
+    },
+    {
+      "id": 329,
+      "book": 5,
+      "chapter": "34",
+      "bookOrder": 328,
+      "timeOrder": 329,
+      "year": 2342,
+      "month": 12,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Hugh",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Bill and Garfield have successfully sent matter through a wormhole; Hugh suggests creating micro-wormhole pairs at SCUT relay stations to prep a chain of wormholes to help defend Skippyland from Fake Hugh; Will suggests seeding wormhole endpoints throughout the UFS in anticipation of finalizing the tech"
+    },
+    {
+      "id": 330,
+      "book": 5,
+      "chapter": "35",
+      "bookOrder": 329,
+      "timeOrder": 330,
+      "year": 2342,
+      "month": 12,
+      "bob": "Will Riker",
+      "replicants": [
+        "Will Riker"
+      ],
+      "system": "Interstellar Space",
+      "planet": "",
+      "city": "",
+      "description": "Will decides a wormhole endpoint in Omicron2 Eridani would be ideal for evacuating the Bobs' descendants"
+    },
+    {
+      "id": 331,
+      "book": 5,
+      "chapter": "36",
+      "bookOrder": 331,
+      "timeOrder": 331,
+      "year": 2343,
+      "month": 3,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Gandalf"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Gandalf has completed the culture survey for the Dragon expedition on Jabberwocky; a Dragon ruler, Alexander, appears to be annexing territory and building an empire"
+    },
+    {
+      "id": 332,
+      "book": 5,
+      "chapter": "38",
+      "bookOrder": 330,
+      "timeOrder": 332,
+      "year": 2343,
+      "month": 5,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hector",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Hector reports that Starfleet threatened him if he didn't reroute around their space"
+    },
+    {
+      "id": 333,
+      "book": 5,
+      "chapter": "39",
+      "bookOrder": 332,
+      "timeOrder": 333,
+      "year": 2343,
+      "month": 6,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Theresa"
+      ],
+      "system": "VIRT",
+      "planet": "",
+      "city": "",
+      "description": "Theresa and Bob discuss cultural, physiological differences among humans, Quinlans, and Pav"
+    },
+    {
+      "id": 334,
+      "book": 5,
+      "chapter": "41",
+      "bookOrder": 333,
+      "timeOrder": 334,
+      "year": 2343,
+      "month": 7,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Charles",
+        "Benny",
+        "Jerry"
+      ],
+      "system": "Sol",
+      "planet": "Earth",
+      "city": "",
+      "description": "Bill visits Charles in Sol system; Earth's reclamation and terraforming of Venus, Mars, and the moon underway; Bill hears a rumor that one of Homer's backups may have survived"
+    },
+    {
+      "id": 335,
+      "book": 5,
+      "chapter": "40",
+      "bookOrder": 335,
+      "timeOrder": 335,
+      "year": 2343,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Howard and Bridgette begin their expedition on Jabberwocky"
+    },
+    {
+      "id": 336,
+      "book": 5,
+      "chapter": "42",
+      "bookOrder": 336,
+      "timeOrder": 336,
+      "year": 2343,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Bridgette is concerned about the trout population; dragon villagers are worried about Alexander"
+    },
+    {
+      "id": 337,
+      "book": 5,
+      "chapter": "51",
+      "bookOrder": 342,
+      "timeOrder": 337,
+      "year": 2343,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Charles",
+        "Jerry"
+      ],
+      "system": "Sol",
+      "planet": "",
+      "city": "",
+      "description": "Charles informs Bill of the origins of Starfleet"
+    },
+    {
+      "id": 338,
+      "book": 5,
+      "chapter": "44",
+      "bookOrder": 338,
+      "timeOrder": 338,
+      "year": 2344,
+      "month": 1,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Alexander's soldiers take control of The Hunter and move it to join the Floatilla"
+    },
+    {
+      "id": 339,
+      "book": 5,
+      "chapter": "45",
+      "bookOrder": 334,
+      "timeOrder": 339,
+      "year": 2344,
+      "month": 3,
+      "bob": "Howard",
+      "replicants": [
+        "Howard"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "Lawsuits filed by Luddies threaten the widespread use of Hueys, but Howard's company is well-prepared"
+    },
+    {
+      "id": 340,
+      "book": 5,
+      "chapter": "47",
+      "bookOrder": 340,
+      "timeOrder": 340,
+      "year": 2344,
+      "month": 4,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Mario"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Bridgette gets work as a scribe with Alexander, who actually seems to be trying to save the dragons; Howard joins the armyPOSSIBLE INCONSISTENCY: it only took 2 days to move the floater, but this chapter is 3-months after previous in January"
+    },
+    {
+      "id": 341,
+      "book": 5,
+      "chapter": "50",
+      "bookOrder": 341,
+      "timeOrder": 341,
+      "year": 2344,
+      "month": 6,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Alexander has visited the far continent of Lemuria and wants to save the population by moving them across the sea; Howard and Bridgette decide to help"
+    },
+    {
+      "id": 342,
+      "book": 5,
+      "chapter": "46",
+      "bookOrder": 337,
+      "timeOrder": 342,
+      "year": 2344,
+      "month": 7,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Theresa",
+        "Bill"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "The Pav have mounted an expedition to their homeworld; Stephen and others are considering building a generation ship; the Quinlans have a colony ship ready to depart; some new human replicants, like the Quinlans, have decided to turn themselves off"
+    },
+    {
+      "id": 343,
+      "book": 5,
+      "chapter": "53",
+      "bookOrder": 343,
+      "timeOrder": 343,
+      "year": 2344,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Mario"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Preparations for the sea voyage to escape the volcanic activity on Atlantis"
+    },
+    {
+      "id": 344,
+      "book": 5,
+      "chapter": "55",
+      "bookOrder": 344,
+      "timeOrder": 344,
+      "year": 2344,
+      "month": 8,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Mario"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "The dragons top off the floater's reservoirs and set off across the ocean; Howard replenishes some of the trout using secret cargo runs; plan to fly half of the population ahead to stretch the food supply"
+    },
+    {
+      "id": 345,
+      "book": 5,
+      "chapter": "57",
+      "bookOrder": 345,
+      "timeOrder": 345,
+      "year": 2344,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget",
+        "Mario"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Using rafts at the halfway point, dragons begin exodus to Lemuria to await the floaters and the rest of the population; Howard's dranny is killed by Alexander's soldiers"
+    },
+    {
+      "id": 346,
+      "book": 5,
+      "chapter": "58",
+      "bookOrder": 346,
+      "timeOrder": 346,
+      "year": 2344,
+      "month": 9,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Garfield",
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and Garfield successfully send a drone through a wormhole"
+    },
+    {
+      "id": 347,
+      "book": 5,
+      "chapter": "59",
+      "bookOrder": 347,
+      "timeOrder": 347,
+      "year": 2344,
+      "month": 9,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Jabberwocky",
+      "planet": "",
+      "city": "",
+      "description": "Howard confronts Alexander after Bridgette is seized; they leave Jabberwocky in a cargo shuttle"
+    },
+    {
+      "id": 348,
+      "book": 5,
+      "chapter": "62",
+      "bookOrder": 348,
+      "timeOrder": 348,
+      "year": 2344,
+      "month": 10,
+      "bob": "Howard",
+      "replicants": [
+        "Howard",
+        "Bridget"
+      ],
+      "system": "Epsilon Indi",
+      "planet": "Big Top",
+      "city": "Trantor",
+      "description": "The dragon migration has been successful, but most left on Atlantis will probably die; Alexander has cut the floaters loose"
+    },
+    {
+      "id": 349,
+      "book": 5,
+      "chapter": "61",
+      "bookOrder": 349,
+      "timeOrder": 349,
+      "year": 2344,
+      "month": 12,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Garfield",
+        "Bob",
+        "Will Riker",
+        "Theresa",
+        "Thor",
+        "Fake Hugh",
+        "Thoth",
+        "Bridget",
+        "Stephen Gilligan",
+        "Hannah Turnbull"
+      ],
+      "system": "Skippyland",
+      "planet": "",
+      "city": "",
+      "description": "First wormhole chain complete; Fake Hugh uses the wormholes to enter Skippyland and download Thoth but is destroyed while escaping"
+    },
+    {
+      "id": 350,
+      "book": 5,
+      "chapter": "63",
+      "bookOrder": 350,
+      "timeOrder": 350,
+      "year": 2345,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Bill and Hugh rendevous at Epsilon Eridani; upon return to Skippyland, Hugh's ship, the Singularity, is mysteriously hijacked and flown out of the system"
+    },
+    {
+      "id": 351,
+      "book": 5,
+      "chapter": "67",
+      "bookOrder": 351,
+      "timeOrder": 351,
+      "year": 2345,
+      "month": 1,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Hugh",
+        "Harry",
+        "Fearless Leader",
+        "Garfield"
+      ],
+      "system": "Skippyland",
+      "planet": "",
+      "city": "",
+      "description": "Fake Hugh is revealed to have been a clone of Mudd (formerly Harry), a Skippy who aided Thoth; another Mudd clone is revealed to have stolen the Singularity, retrieved Thoth from the Skippies' Oort cloud, and escaped out system"
+    },
+    {
+      "id": 352,
+      "book": 5,
+      "chapter": "66",
+      "bookOrder": 352,
+      "timeOrder": 352,
+      "year": 2345,
+      "month": 2,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neil",
+        "Will Riker"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "",
+      "city": "",
+      "description": "Will visits the Bellerophon and they make plans for evacuating the Ever Onward Society from Romulus"
+    },
+    {
+      "id": 353,
+      "book": 5,
+      "chapter": "69",
+      "bookOrder": 353,
+      "timeOrder": 353,
+      "year": 2345,
+      "month": 2,
+      "bob": "Herschel",
+      "replicants": [
+        "Herschel",
+        "Neal",
+        "Will Riker"
+      ],
+      "system": "Omicron2 Eridani",
+      "planet": "Romulus",
+      "city": "",
+      "description": "Will, Neal, and Herschel evacuate the Ever Onward Society (and their descendants) from Romulus to the Fargo"
+    },
+    {
+      "id": 354,
+      "book": 5,
+      "chapter": "64",
+      "bookOrder": 354,
+      "timeOrder": 354,
+      "year": 2345,
+      "month": 6,
+      "bob": "Ferb",
+      "replicants": [
+        "Ferb",
+        "George"
+      ],
+      "system": "Galactic North",
+      "planet": "",
+      "city": "",
+      "description": "Ferb receives another of George's reports from galactic north; emails the report along to Bill"
+    },
+    {
+      "id": 355,
+      "book": 5,
+      "chapter": "65",
+      "bookOrder": 355,
+      "timeOrder": 355,
+      "year": 2345,
+      "month": 6,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Saggitarius A*",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae visit Sagittarius A*; the Central Antimatter Works station directs them to the Capital Archives and they depart back towards the wormhole network"
+    },
+    {
+      "id": 356,
+      "book": 5,
+      "chapter": "68",
+      "bookOrder": 356,
+      "timeOrder": 356,
+      "year": 2345,
+      "month": 6,
+      "bob": "Icarus",
+      "replicants": [
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Federation Capital",
+      "planet": "",
+      "city": "",
+      "description": "Ick and Dae visit the Federation Capital and consult the Archivist POSSIBLE INCONSISTENCY: it should have taken 7-years to return to the Central Antimatter Works system and the wormhole network , but this chapter is the same as previous Icarus chapter - June 2345"
+    },
+    {
+      "id": 357,
+      "book": 5,
+      "chapter": "70",
+      "bookOrder": 357,
+      "timeOrder": 357,
+      "year": 2345,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Icarus",
+        "Daedalus"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Ick and Dae visit Bill in virt and report on the Federation; a super-massive black hole at the center of a dwarf galaxy (Nemesis, on the other side of the Milky Way) is going to collide with Sagittarius A* causing a gamma ray burst that will sterilize the galaxy POSSIBLE INCONSISTENCY: it should have taken years to return to SCUT range with the Bobiverse, but this chapter is the same date as previous Icarus chapter - June 2345"
+    },
+    {
+      "id": 358,
+      "book": 5,
+      "chapter": "71",
+      "bookOrder": 358,
+      "timeOrder": 358,
+      "year": 2345,
+      "month": 6,
+      "bob": "Bill",
+      "replicants": [
+        "Bill",
+        "Icarus",
+        "Daedalus",
+        "Garfield",
+        "Bob",
+        "Will Riker"
+      ],
+      "system": "VIRT",
+      "planet": "Moot",
+      "city": "",
+      "description": "Moot with 10,000+ Bobs and replicants in attendance; in ~100,000 years, Nemesis will either (a) collide with Sagittarius A* and sterilize the galaxy or (b) a near miss that will destroy a significant number of systems in the core; the entire Federation was digitized and transported to ships already on the way to the Large Magellanic Cloud"
+    },
+    {
+      "id": 359,
+      "book": 5,
+      "chapter": "72",
+      "bookOrder": 359,
+      "timeOrder": 359,
+      "year": 2345,
+      "month": 8,
+      "bob": "Bob",
+      "replicants": [
+        "Bob",
+        "Bill",
+        "Garfield",
+        "Will Riker",
+        "Stephen Gilligan"
+      ],
+      "system": "Epsilon Eridani",
+      "planet": "Ragnarok",
+      "city": "",
+      "description": "Stephen and the megastructure consortiums want to build combination megastructures, surge drives, and wormhole transit to escape the galaxy; Bob is on route to rendezvous with the Fargo"
+    }
+  ]
+}
