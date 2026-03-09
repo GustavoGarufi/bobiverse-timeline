@@ -4,6 +4,8 @@
 
 (function () {
   const bookCheckboxes = document.getElementById('book-checkboxes');
+  const filterToggle = document.getElementById('filter-toggle');
+  const controlsPanel = document.getElementById('controls-panel');
   const filterBob = document.getElementById('filter-bob');
   const filterYear = document.getElementById('filter-year');
   const filterSystem = document.getElementById('filter-system');
@@ -16,6 +18,8 @@
   const zoomInBtn = document.getElementById('zoom-in');
   const zoomOutBtn = document.getElementById('zoom-out');
   const zoomLabel = document.getElementById('zoom-label');
+  const eventListPane = document.getElementById('event-list-pane');
+  const eventsToggle = document.getElementById('events-toggle');
 
   let selectedEventId = null;
   let zoomLevel = 1;
@@ -266,6 +270,45 @@
         }
       });
     }
+    if (filterToggle && controlsPanel) {
+      if (window.innerWidth <= 768) {
+        document.body.classList.add('filters-open');
+        filterToggle.setAttribute('aria-expanded', 'true');
+        filterToggle.textContent = 'Filters ▴';
+      }
+      filterToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = document.body.classList.toggle('filters-open');
+        filterToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        filterToggle.textContent = open ? 'Filters ▴' : 'Filters ▾';
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!document.body.classList.contains('filters-open')) return;
+        if (e.target.closest('.controls') || e.target.closest('#filter-toggle')) return;
+        document.body.classList.remove('filters-open');
+        filterToggle.setAttribute('aria-expanded', 'false');
+        filterToggle.textContent = 'Filters ▾';
+      });
+    }
+    if (eventsToggle && eventListPane) {
+      eventsToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = document.body.classList.toggle('events-open');
+        eventsToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        eventsToggle.textContent = open ? '<' : '>';
+        eventsToggle.setAttribute('aria-label', open ? 'Close events list' : 'Open events list');
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!document.body.classList.contains('events-open')) return;
+        if (e.target.closest('#event-list-pane') || e.target.closest('#events-toggle')) return;
+        document.body.classList.remove('events-open');
+        eventsToggle.setAttribute('aria-expanded', 'false');
+        eventsToggle.textContent = '>';
+        eventsToggle.setAttribute('aria-label', 'Open events list');
+      });
+    }
     filterBob.addEventListener('change', () => {
       refreshFilterOptions(true);
       refreshChapterOptions();
@@ -327,6 +370,138 @@
       let startScrollLeft = 0;
       let startContainerScrollTop = 0;
       let dragScrollTarget = null;
+
+      let isTouchDragging = false;
+      let touchDragScrollTarget = null;
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let touchStartScrollLeft = 0;
+      let touchStartContainerScrollTop = 0;
+      let touchDidPan = false;
+      let isPinching = false;
+      let pinchInitialDistance = 0;
+      let pinchInitialZoom = 1;
+      let pinchScrollTarget = null;
+      let pinchCenterX = 0;
+      let pinchCenterY = 0;
+      let pinchRectLeft = 0;
+      let tapStartX = 0;
+      let tapStartY = 0;
+      let tapStartTime = 0;
+      let tapTarget = null;
+      const TAP_MAX_MS = 300;
+      const TAP_MAX_PX = 10;
+
+      function touchDistance(t0, t1) {
+        return Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY);
+      }
+
+      timelineContainer.addEventListener('touchstart', function (e) {
+        if (e.touches.length === 2) {
+          if (touchDragScrollTarget) {
+            touchDragScrollTarget.classList.remove('dragging');
+            touchDragScrollTarget = null;
+          }
+          isTouchDragging = false;
+          tapTarget = null;
+          isPinching = true;
+          pinchScrollTarget = getScrollTarget();
+          pinchInitialDistance = touchDistance(e.touches[0], e.touches[1]);
+          pinchInitialZoom = zoomLevel;
+          pinchCenterX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          pinchCenterY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          if (pinchScrollTarget) {
+            const rect = pinchScrollTarget.getBoundingClientRect();
+            pinchRectLeft = rect.left;
+          }
+          return;
+        }
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          tapStartX = t.clientX;
+          tapStartY = t.clientY;
+          tapStartTime = Date.now();
+          tapTarget = e.target;
+          touchDidPan = false;
+          if (!t.target.closest('.event-marker, .event-dot, button')) {
+            const scrollTarget = e.target.closest('.timeline-chart-wrap') && getScrollTarget();
+            if (scrollTarget) {
+              touchDragScrollTarget = scrollTarget;
+              isTouchDragging = true;
+              touchStartX = t.clientX;
+              touchStartY = t.clientY;
+              touchStartScrollLeft = scrollTarget.scrollLeft;
+              touchStartContainerScrollTop = timelineContainer.scrollTop;
+              scrollTarget.classList.add('dragging');
+            }
+          }
+        }
+      }, { passive: true });
+
+      timelineContainer.addEventListener('touchmove', function (e) {
+        if (e.touches.length === 2 && isPinching && pinchScrollTarget) {
+          e.preventDefault();
+          const dist = touchDistance(e.touches[0], e.touches[1]);
+          const scale = dist / pinchInitialDistance;
+          const oldZoom = zoomLevel;
+          const newZoom = Math.max(0.25, Math.min(3, pinchInitialZoom * scale));
+          const centerX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const cursorOffset = centerX - pinchRectLeft;
+          const contentX = pinchScrollTarget.scrollLeft + (centerX - pinchRectLeft);
+          zoomLevel = newZoom;
+          if (zoomLabel) zoomLabel.textContent = Math.round(zoomLevel * 100) + '%';
+          render();
+          const maxScroll = Math.max(0, pinchScrollTarget.scrollWidth - pinchScrollTarget.clientWidth);
+          pinchScrollTarget.scrollLeft = Math.max(0, Math.min(maxScroll, contentX * (newZoom / oldZoom) - cursorOffset));
+          return;
+        }
+        if (e.touches.length === 1 && isTouchDragging && touchDragScrollTarget) {
+          e.preventDefault();
+          touchDidPan = true;
+          const t = e.touches[0];
+          touchDragScrollTarget.scrollLeft = touchStartScrollLeft + (touchStartX - t.clientX);
+          timelineContainer.scrollTop = touchStartContainerScrollTop + (touchStartY - t.clientY);
+        }
+      }, { passive: false });
+
+      function handleTouchEnd(e) {
+        if (e.touches.length === 2) return;
+        if (e.touches.length < 2 && isPinching) {
+          isPinching = false;
+          pinchScrollTarget = null;
+        }
+        if (e.touches.length === 0) {
+          if (isTouchDragging && touchDragScrollTarget) {
+            touchDragScrollTarget.classList.remove('dragging');
+            touchDragScrollTarget = null;
+          }
+          isTouchDragging = false;
+          if (!touchDidPan && !isPinching && tapStartTime) {
+            const ct = e.changedTouches[0];
+            if (ct) {
+              const dt = Date.now() - tapStartTime;
+              const dx = ct.clientX - tapStartX;
+              const dy = ct.clientY - tapStartY;
+              if (dt < TAP_MAX_MS && Math.hypot(dx, dy) < TAP_MAX_PX) {
+                e.preventDefault();
+                const marker = tapTarget && tapTarget.closest ? tapTarget.closest('.event-marker') : null;
+                if (marker && marker.dataset.eventId) {
+                  selectedEventId = parseInt(marker.dataset.eventId, 10);
+                  render();
+                } else if (!(tapTarget && tapTarget.closest && tapTarget.closest('button'))) {
+                  selectedEventId = null;
+                  render();
+                }
+              }
+            }
+          }
+          tapStartTime = 0;
+          tapTarget = null;
+        }
+      }
+      document.addEventListener('touchend', handleTouchEnd, { passive: false });
+      document.addEventListener('touchcancel', handleTouchEnd, { passive: false });
+
       timelineContainer.addEventListener('mousedown', function (e) {
         if (e.target.closest('.event-marker, .event-dot, button')) return;
         const scrollTarget = e.target.closest('.timeline-chart-wrap') && getScrollTarget();
@@ -365,7 +540,6 @@
       });
     }
 
-    const eventListPane = document.getElementById('event-list-pane');
     if (eventListPane) {
       let paneDragging = false;
       let paneStartClientY = 0;

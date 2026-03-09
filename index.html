@@ -8,11 +8,16 @@
 </head>
 <body>
   <header class="header">
-    <h1>Bobiverse Timeline</h1>
+    <div class="header-main">
+      <h1>Bobiverse Timeline</h1>
+      <button type="button" id="filter-toggle" class="filter-toggle" aria-expanded="true" aria-controls="controls-panel">
+        Filters ▴
+      </button>
+    </div>
     <p class="subtitle">Spoiler-safe: show only events up to where you've read</p>
   </header>
 
-  <section class="controls">
+  <section class="controls" id="controls-panel">
     <div class="control-group">
       <label>Include books</label>
       <div id="book-checkboxes" class="book-checkboxes" aria-label="Which books to include in timeline"></div>
@@ -32,6 +37,9 @@
       </div>
     </div>
     <div class="control-group">
+      <label>⎯ or ⎯</label>
+    </div>
+    <div class="control-group">
       <label for="chapter-select">Show events up to chapter</label>
       <select id="chapter-select" aria-label="Chapter (narrative order)"></select>
     </div>
@@ -44,6 +52,7 @@
       <p id="no-events-msg" class="no-events hidden">No events in this range.</p>
     </aside>
     <div class="timeline-container">
+      <button type="button" id="events-toggle" class="events-toggle" aria-expanded="false" aria-controls="event-list-pane" aria-label="Toggle events list">&gt;</button>
       <div class="zoom-controls" id="zoom-controls" aria-label="Timeline zoom">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <span id="zoom-label">100%</span>

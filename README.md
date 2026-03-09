@@ -1,12 +1,14 @@
-# Bobiverse Timeline
+# [Bobiverse Timeline](https://gustavogarufi.github.io/bobiverse-timeline/)
 
-A spoiler-safe, interactive timeline for **We Are Legion (We Are Bob)** and the rest of the Bobiverse series (Dennis E. Taylor). Choose how far you've read (by chapter or by Bob / year / star system), and the page shows only events up to that point.
+A spoiler-safe, interactive timeline for **We Are Legion (We Are Bob)** and the rest of the Bobiverse series (Dennis E. Taylor). Choose how far you've read (by chapter or by Bob / year / star system), and the page shows only events up to that point. 
+
+To see it live go to https://gustavogarufi.github.io/bobiverse-timeline/. 
 
 ~~**This timeline currently includes only Book 1.** Books 2–5 will be added later without spoilers.~~ Earlier draft of the project, I decided I should add all events. I can filter through them anyways.
 
-## Try it
+## Want to try it on your own machine?
 
-- **on local:** Open `index.html` in a browser, or serve the folder locally (e.g. `npx serve .` or XAMPP) so `data/events.json` loads correctly.
+- **Download the whole site on your local:** Open `index.html` in a browser, or serve the folder locally (e.g. `npx serve .` or XAMPP) so `data/events.json` loads correctly.
 
 ## How to use
 
@@ -31,8 +33,6 @@ To replace `data/events.json` with all events from the sheet (~300 events across
 Events are stored in **`data/events.json`**.
 
 - **Schema:** Each event has: `id`, `book`, `chapter`, `bookOrder`, `timeOrder`, `year`, `month`, `bob`, `replicants` (array), `system`, `planet`, `city`, `description`. Optional: `death` (boolean) — set to `true` when the event is a replicant death (sheet marks these with a star in the Bob cell).
-- **Book 1 only (no spoilers):** Add or edit events under the `events` array. Use `book: 1` and set `bookOrder` to narrative order and `timeOrder` to in-universe chronological order. Use the sheet's Chapter values as-is so ordering matches the source.
-- **Later books:** When you've read more, filter the sheet by "Book" and copy only those rows into `events.json`.
 
 ## Tech
 
