@@ -2,12 +2,11 @@
 
 A spoiler-safe, interactive timeline for **We Are Legion (We Are Bob)** and the rest of the Bobiverse series (Dennis E. Taylor). Choose how far you've read (by chapter or by Bob / year / star system), and the page shows only events up to that point.
 
-**This timeline currently includes only Book 1.** Books 2–5 will be added later without spoilers.
+~~**This timeline currently includes only Book 1.** Books 2–5 will be added later without spoilers.~~ Earlier draft of the project, I decided I should add all events. I can filter through them anyways.
 
 ## Try it
 
-- **GitHub Pages:** After pushing to GitHub, enable Pages (Settings → Pages → Source: main branch, root or `/docs`) and open the site URL.
-- **Local:** Open `index.html` in a browser, or serve the folder locally (e.g. `npx serve .` or XAMPP) so `data/events.json` loads correctly.
+- **on local:** Open `index.html` in a browser, or serve the folder locally (e.g. `npx serve .` or XAMPP) so `data/events.json` loads correctly.
 
 ## How to use
 
@@ -18,7 +17,7 @@ A spoiler-safe, interactive timeline for **We Are Legion (We Are Bob)** and the 
 
 Event data is sourced from (or can be imported from) the **[Bobiverse Timeline Enhanced](https://docs.google.com/spreadsheets/d/14y-p8LIa2CK87mbTefCNQwRNgrNNUlB0/edit?gid=1783599125)** Google Sheet. Filter by the "Book" column to avoid spoilers when copying rows into `data/events.json`. In the sheet, a **star in the Bob column** (e.g. `*Milo*`) indicates a death event; when importing, set `death: true` and store the name without the star in `bob`.
 
-### Reimport from Google Sheet
+### (On local builds) Reimport from Google Sheet
 
 To replace `data/events.json` with all events from the sheet (~300 events across all books):
 
